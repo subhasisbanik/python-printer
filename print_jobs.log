@@ -1,0 +1,1623 @@
+2025-07-27 17:50:19,122 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\AppointmentReceipt_avisikta.pdf
+2025-07-27 17:50:19,165 - ERROR - Failed to print files_to_print\AppointmentReceipt_avisikta.pdf on HP LaserJet 1020: (31, 'ShellExecute', 'A device attached to the system is not functioning.')
+2025-07-27 17:53:10,457 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\AppointmentReceipt_avisikta.pdf
+2025-07-27 17:53:10,623 - INFO - Print command sent successfully for files_to_print\AppointmentReceipt_avisikta.pdf
+2025-07-27 17:56:45,694 - ERROR - Failed to set paper size: module 'win32print' has no attribute 'DM_PAPERSIZE'
+2025-07-27 17:58:53,762 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-07-27 18:02:00,862 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-07-27 18:06:12,394 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-07-27 18:06:14,934 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\3858112501274693_RECEIPT_DOC.pdf
+2025-07-27 18:06:15,297 - INFO - Print command sent successfully for files_to_print\3858112501274693_RECEIPT_DOC.pdf
+2025-07-27 18:06:17,298 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7215111709083387_POLICY_DOC.pdf
+2025-07-27 18:06:17,420 - INFO - Print command sent successfully for files_to_print\7215111709083387_POLICY_DOC.pdf
+2025-07-27 18:06:19,421 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7215111709083387_RECEIPT_DOC.pdf
+2025-07-27 18:06:19,511 - INFO - Print command sent successfully for files_to_print\7215111709083387_RECEIPT_DOC.pdf
+2025-08-10 15:01:40,925 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-08-10 15:01:49,934 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41474839.pdf
+2025-08-10 15:01:50,595 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41474839.pdf
+2025-08-10 15:01:52,596 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41474914.pdf
+2025-08-10 15:01:52,697 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41474914.pdf
+2025-08-10 15:01:54,698 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475103.pdf
+2025-08-10 15:01:54,881 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475103.pdf
+2025-08-10 15:04:32,961 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-08-10 15:04:35,325 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475163.pdf
+2025-08-10 15:04:36,263 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475163.pdf
+2025-08-10 15:04:38,264 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475184.pdf
+2025-08-10 15:04:38,358 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475184.pdf
+2025-08-10 15:04:40,358 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475213.pdf
+2025-08-10 15:04:40,437 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475213.pdf
+2025-08-10 15:04:42,438 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475234.pdf
+2025-08-10 15:04:42,524 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475234.pdf
+2025-08-10 15:04:44,525 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475254.pdf
+2025-08-10 15:04:44,599 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475254.pdf
+2025-08-10 15:04:46,600 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475296.pdf
+2025-08-10 15:04:46,675 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475296.pdf
+2025-08-10 15:04:48,675 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475320.pdf
+2025-08-10 15:04:48,746 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475320.pdf
+2025-08-10 15:04:50,746 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475342.pdf
+2025-08-10 15:04:50,826 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475342.pdf
+2025-08-10 15:04:52,826 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475385.pdf
+2025-08-10 15:04:52,896 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475385.pdf
+2025-08-10 15:04:54,897 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-41475492.pdf
+2025-08-10 15:04:55,030 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-41475492.pdf
+2025-08-10 15:10:07,272 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-08-10 15:10:09,675 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Merchant Summary Details.pdf
+2025-08-10 15:10:10,714 - INFO - Print command sent successfully for files_to_print\Merchant Summary Details.pdf
+2025-08-17 16:18:17,648 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-08-17 16:20:15,075 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939349.pdf
+2025-08-17 16:20:16,681 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939349.pdf
+2025-08-17 16:20:18,682 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939374.pdf
+2025-08-17 16:20:18,752 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939374.pdf
+2025-08-17 16:20:20,753 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939457.pdf
+2025-08-17 16:20:20,899 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939457.pdf
+2025-08-17 16:20:22,900 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939508.pdf
+2025-08-17 16:20:22,966 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939508.pdf
+2025-08-17 16:20:24,967 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939518.pdf
+2025-08-17 16:20:25,037 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939518.pdf
+2025-08-17 16:20:27,038 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939578.pdf
+2025-08-17 16:20:27,106 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939578.pdf
+2025-08-17 16:20:29,106 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939679.pdf
+2025-08-17 16:20:29,227 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939679.pdf
+2025-08-17 16:20:31,228 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939710.pdf
+2025-08-17 16:20:31,290 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939710.pdf
+2025-08-17 16:20:33,291 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939717.pdf
+2025-08-17 16:20:33,364 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939717.pdf
+2025-08-17 16:20:35,364 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939738.pdf
+2025-08-17 16:20:35,465 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939738.pdf
+2025-08-17 16:20:37,466 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939768.pdf
+2025-08-17 16:20:37,598 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939768.pdf
+2025-08-17 16:20:39,598 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939782.pdf
+2025-08-17 16:20:39,669 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939782.pdf
+2025-08-17 16:20:41,670 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939809.pdf
+2025-08-17 16:20:41,737 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939809.pdf
+2025-08-17 16:20:43,836 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939832.pdf
+2025-08-17 16:20:44,537 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939832.pdf
+2025-08-17 16:20:46,538 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939839.pdf
+2025-08-17 16:20:46,602 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939839.pdf
+2025-08-17 16:20:48,603 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939867.pdf
+2025-08-17 16:20:48,677 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939867.pdf
+2025-08-17 16:20:50,678 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939893.pdf
+2025-08-17 16:20:50,747 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939893.pdf
+2025-08-17 16:20:52,748 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939921.pdf
+2025-08-17 16:20:52,815 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939921.pdf
+2025-08-17 16:20:54,815 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-42939926.pdf
+2025-08-17 16:20:54,883 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-42939926.pdf
+2025-08-17 16:30:00,493 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-08-17 16:30:02,514 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Merchant Summary Details.pdf
+2025-08-17 16:30:05,487 - INFO - Print command sent successfully for files_to_print\Merchant Summary Details.pdf
+2025-08-30 00:27:58,678 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-08-30 00:28:00,977 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44571749.pdf
+2025-08-30 00:28:03,342 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44571749.pdf
+2025-08-30 00:28:05,342 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44573396.pdf
+2025-08-30 00:28:05,410 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44573396.pdf
+2025-08-30 00:28:07,411 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44573894.pdf
+2025-08-30 00:28:07,478 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44573894.pdf
+2025-08-30 00:28:09,479 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44574060.pdf
+2025-08-30 00:28:09,551 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44574060.pdf
+2025-08-30 00:28:11,552 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44574369.pdf
+2025-08-30 00:28:11,627 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44574369.pdf
+2025-08-30 00:28:13,628 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44574556.pdf
+2025-08-30 00:28:13,701 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44574556.pdf
+2025-08-30 00:28:15,701 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44575350.pdf
+2025-08-30 00:28:15,805 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44575350.pdf
+2025-08-30 00:28:17,806 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44575674.pdf
+2025-08-30 00:28:17,865 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44575674.pdf
+2025-08-30 00:28:19,865 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44575947.pdf
+2025-08-30 00:28:19,930 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44575947.pdf
+2025-08-30 00:28:21,930 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44576117.pdf
+2025-08-30 00:28:21,992 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44576117.pdf
+2025-08-30 00:28:23,992 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44576398.pdf
+2025-08-30 00:28:24,051 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44576398.pdf
+2025-08-30 00:28:26,051 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44576702.pdf
+2025-08-30 00:28:26,118 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44576702.pdf
+2025-08-30 00:28:28,119 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44577050.pdf
+2025-08-30 00:28:28,191 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44577050.pdf
+2025-08-30 00:28:30,192 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44578041.pdf
+2025-08-30 00:28:30,276 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44578041.pdf
+2025-08-30 00:28:32,278 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44578437.pdf
+2025-08-30 00:28:32,476 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44578437.pdf
+2025-08-30 00:28:34,477 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44578994.pdf
+2025-08-30 00:28:34,540 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44578994.pdf
+2025-08-30 00:28:36,541 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44579464.pdf
+2025-08-30 00:28:36,641 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44579464.pdf
+2025-08-30 00:28:38,641 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44580317.pdf
+2025-08-30 00:28:40,301 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44580317.pdf
+2025-08-30 00:28:42,302 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44580565.pdf
+2025-08-30 00:28:42,433 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44580565.pdf
+2025-08-30 00:28:44,433 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44581536.pdf
+2025-08-30 00:28:44,527 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44581536.pdf
+2025-08-30 00:28:46,528 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44582481.pdf
+2025-08-30 00:28:46,588 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44582481.pdf
+2025-08-30 00:28:48,589 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44583105.pdf
+2025-08-30 00:28:48,672 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44583105.pdf
+2025-08-30 00:28:50,673 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44583843.pdf
+2025-08-30 00:28:50,758 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44583843.pdf
+2025-08-30 00:28:52,793 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-44584659.pdf
+2025-08-30 00:28:52,923 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-44584659.pdf
+2025-09-07 15:19:52,314 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-09-07 15:19:55,355 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729374.pdf
+2025-09-07 15:19:58,721 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729374.pdf
+2025-09-07 15:20:00,721 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729404.pdf
+2025-09-07 15:20:01,565 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729404.pdf
+2025-09-07 15:20:03,565 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729428.pdf
+2025-09-07 15:20:04,206 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729428.pdf
+2025-09-07 15:20:06,207 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729458.pdf
+2025-09-07 15:20:06,271 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729458.pdf
+2025-09-07 15:20:08,271 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729483.pdf
+2025-09-07 15:20:08,327 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729483.pdf
+2025-09-07 15:20:10,328 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729491.pdf
+2025-09-07 15:20:10,388 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729491.pdf
+2025-09-07 15:20:12,388 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729528.pdf
+2025-09-07 15:20:12,524 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729528.pdf
+2025-09-07 15:20:14,524 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729536.pdf
+2025-09-07 15:20:14,592 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729536.pdf
+2025-09-07 15:20:16,593 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729570.pdf
+2025-09-07 15:20:16,655 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729570.pdf
+2025-09-07 15:20:18,655 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729618.pdf
+2025-09-07 15:20:19,031 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729618.pdf
+2025-09-07 15:20:21,032 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729664.pdf
+2025-09-07 15:20:21,099 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729664.pdf
+2025-09-07 15:20:23,100 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729699.pdf
+2025-09-07 15:20:23,156 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729699.pdf
+2025-09-07 15:20:25,156 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729733.pdf
+2025-09-07 15:20:25,209 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729733.pdf
+2025-09-07 15:20:27,210 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729796.pdf
+2025-09-07 15:20:27,267 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729796.pdf
+2025-09-07 15:20:29,268 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729809.pdf
+2025-09-07 15:20:29,320 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729809.pdf
+2025-09-07 15:20:31,321 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729842.pdf
+2025-09-07 15:20:31,376 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729842.pdf
+2025-09-07 15:20:33,377 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-47729861.pdf
+2025-09-07 15:20:33,434 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-47729861.pdf
+2025-09-07 15:28:19,784 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-09-07 15:28:21,422 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Merchant Summary Details.pdf
+2025-09-07 15:28:21,805 - INFO - Print command sent successfully for files_to_print\Merchant Summary Details.pdf
+2025-09-14 23:39:49,094 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-09-14 23:40:08,345 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49592349.pdf
+2025-09-14 23:40:09,043 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49592349.pdf
+2025-09-14 23:40:11,043 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49592483.pdf
+2025-09-14 23:40:11,114 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49592483.pdf
+2025-09-14 23:40:13,115 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49592634.pdf
+2025-09-14 23:40:13,195 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49592634.pdf
+2025-09-14 23:40:15,196 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49592686.pdf
+2025-09-14 23:40:15,259 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49592686.pdf
+2025-09-14 23:40:17,260 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49592802.pdf
+2025-09-14 23:40:17,322 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49592802.pdf
+2025-09-14 23:40:19,323 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49592845.pdf
+2025-09-14 23:40:19,386 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49592845.pdf
+2025-09-14 23:40:21,387 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49592905.pdf
+2025-09-14 23:40:21,447 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49592905.pdf
+2025-09-14 23:40:23,448 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49592959.pdf
+2025-09-14 23:40:23,507 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49592959.pdf
+2025-09-14 23:40:25,508 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49593095.pdf
+2025-09-14 23:40:25,570 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49593095.pdf
+2025-09-14 23:40:27,571 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49593181.pdf
+2025-09-14 23:40:27,629 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49593181.pdf
+2025-09-14 23:40:29,630 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49593228.pdf
+2025-09-14 23:40:29,699 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49593228.pdf
+2025-09-14 23:40:31,700 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49593430.pdf
+2025-09-14 23:40:31,788 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49593430.pdf
+2025-09-14 23:40:33,788 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49593551.pdf
+2025-09-14 23:40:33,851 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49593551.pdf
+2025-09-14 23:40:35,851 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49593611.pdf
+2025-09-14 23:40:35,909 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49593611.pdf
+2025-09-14 23:40:37,910 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-49593657.pdf
+2025-09-14 23:40:37,996 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-49593657.pdf
+2025-09-26 08:16:16,121 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-09-26 08:16:19,810 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52588643.pdf
+2025-09-26 08:16:20,859 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52588643.pdf
+2025-09-26 08:16:22,860 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52588903.pdf
+2025-09-26 08:16:22,924 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52588903.pdf
+2025-09-26 08:16:24,924 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52588952.pdf
+2025-09-26 08:16:24,993 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52588952.pdf
+2025-09-26 08:16:26,993 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52588988.pdf
+2025-09-26 08:16:27,052 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52588988.pdf
+2025-09-26 08:16:29,053 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52589095.pdf
+2025-09-26 08:16:31,313 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52589095.pdf
+2025-09-26 08:16:33,313 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52589143.pdf
+2025-09-26 08:16:33,381 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52589143.pdf
+2025-09-26 08:16:35,382 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52589197.pdf
+2025-09-26 08:16:35,443 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52589197.pdf
+2025-09-26 08:16:37,444 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52589225.pdf
+2025-09-26 08:16:37,505 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52589225.pdf
+2025-09-26 08:16:39,505 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52589342.pdf
+2025-09-26 08:16:39,571 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52589342.pdf
+2025-09-26 08:16:41,572 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52589397.pdf
+2025-09-26 08:16:41,785 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52589397.pdf
+2025-09-26 08:16:43,786 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52589451.pdf
+2025-09-26 08:16:43,845 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52589451.pdf
+2025-09-26 08:16:45,845 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52589489.pdf
+2025-09-26 08:16:45,907 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52589489.pdf
+2025-09-26 08:16:47,908 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-52589563.pdf
+2025-09-26 08:16:48,153 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-52589563.pdf
+2025-11-16 21:22:50,084 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-11-16 21:22:53,208 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64514924.pdf
+2025-11-16 21:22:54,011 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64514924.pdf
+2025-11-16 21:22:56,011 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64514969.pdf
+2025-11-16 21:22:56,090 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64514969.pdf
+2025-11-16 21:22:58,091 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515009.pdf
+2025-11-16 21:22:58,195 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515009.pdf
+2025-11-16 21:23:00,196 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515041.pdf
+2025-11-16 21:23:00,299 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515041.pdf
+2025-11-16 21:23:02,300 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515067.pdf
+2025-11-16 21:23:02,372 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515067.pdf
+2025-11-16 21:23:04,372 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515132.pdf
+2025-11-16 21:23:04,442 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515132.pdf
+2025-11-16 21:23:06,443 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515196.pdf
+2025-11-16 21:23:06,553 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515196.pdf
+2025-11-16 21:23:08,554 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515220.pdf
+2025-11-16 21:23:08,703 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515220.pdf
+2025-11-16 21:23:10,703 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515258.pdf
+2025-11-16 21:23:10,829 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515258.pdf
+2025-11-16 21:23:12,829 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515283.pdf
+2025-11-16 21:23:12,919 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515283.pdf
+2025-11-16 21:23:14,919 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515323.pdf
+2025-11-16 21:23:15,015 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515323.pdf
+2025-11-16 21:23:17,016 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515348.pdf
+2025-11-16 21:23:17,235 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515348.pdf
+2025-11-16 21:23:19,235 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515404.pdf
+2025-11-16 21:23:19,309 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515404.pdf
+2025-11-16 21:23:21,310 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515441.pdf
+2025-11-16 21:23:21,397 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515441.pdf
+2025-11-16 21:23:23,397 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515464.pdf
+2025-11-16 21:23:23,504 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515464.pdf
+2025-11-16 21:23:25,505 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515499.pdf
+2025-11-16 21:23:25,623 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515499.pdf
+2025-11-16 21:23:27,624 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515525.pdf
+2025-11-16 21:23:27,717 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515525.pdf
+2025-11-16 21:23:29,717 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515564.pdf
+2025-11-16 21:23:29,798 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515564.pdf
+2025-11-16 21:23:31,799 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515619.pdf
+2025-11-16 21:23:31,875 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515619.pdf
+2025-11-16 21:23:33,876 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515657.pdf
+2025-11-16 21:23:33,968 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515657.pdf
+2025-11-16 21:23:35,969 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515702.pdf
+2025-11-16 21:23:36,050 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515702.pdf
+2025-11-16 21:23:38,051 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515751.pdf
+2025-11-16 21:23:38,182 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515751.pdf
+2025-11-16 21:23:40,182 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515788.pdf
+2025-11-16 21:23:40,298 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515788.pdf
+2025-11-16 21:23:42,298 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515831.pdf
+2025-11-16 21:23:42,369 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515831.pdf
+2025-11-16 21:23:44,370 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515855.pdf
+2025-11-16 21:23:44,441 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515855.pdf
+2025-11-16 21:23:46,442 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515913.pdf
+2025-11-16 21:23:46,513 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515913.pdf
+2025-11-16 21:23:48,514 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64515956.pdf
+2025-11-16 21:23:48,583 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64515956.pdf
+2025-11-16 21:23:50,584 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64516011.pdf
+2025-11-16 21:23:50,674 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64516011.pdf
+2025-11-16 21:23:52,674 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64516048.pdf
+2025-11-16 21:23:52,742 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64516048.pdf
+2025-11-16 21:23:54,742 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-64516215.pdf
+2025-11-16 21:23:54,898 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-64516215.pdf
+2025-12-08 12:25:52,616 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-12-08 12:25:54,374 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69203434.pdf
+2025-12-08 12:25:55,406 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69203434.pdf
+2025-12-08 12:25:57,407 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69203498.pdf
+2025-12-08 12:25:57,477 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69203498.pdf
+2025-12-08 12:25:59,477 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69203553.pdf
+2025-12-08 12:25:59,549 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69203553.pdf
+2025-12-08 12:26:01,549 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69203594.pdf
+2025-12-08 12:26:02,326 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69203594.pdf
+2025-12-08 12:26:04,326 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69203679.pdf
+2025-12-08 12:26:04,388 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69203679.pdf
+2025-12-08 12:26:06,388 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69203719.pdf
+2025-12-08 12:26:06,454 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69203719.pdf
+2025-12-08 12:26:08,455 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69203794.pdf
+2025-12-08 12:26:08,526 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69203794.pdf
+2025-12-08 12:26:10,526 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69203856.pdf
+2025-12-08 12:26:10,599 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69203856.pdf
+2025-12-08 12:26:12,600 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69203909.pdf
+2025-12-08 12:26:12,665 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69203909.pdf
+2025-12-08 12:26:14,665 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69204004.pdf
+2025-12-08 12:26:14,732 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69204004.pdf
+2025-12-08 12:26:16,732 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69204046.pdf
+2025-12-08 12:26:16,802 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69204046.pdf
+2025-12-08 12:26:18,802 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69204109.pdf
+2025-12-08 12:26:18,866 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69204109.pdf
+2025-12-08 12:26:20,866 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69204162.pdf
+2025-12-08 12:26:20,933 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69204162.pdf
+2025-12-08 12:26:22,934 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69204212.pdf
+2025-12-08 12:26:23,000 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69204212.pdf
+2025-12-08 12:26:25,000 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69204268.pdf
+2025-12-08 12:26:25,072 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69204268.pdf
+2025-12-08 12:26:27,076 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69204304.pdf
+2025-12-08 12:26:27,162 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69204304.pdf
+2025-12-08 12:26:29,162 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69204500.pdf
+2025-12-08 12:26:29,230 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69204500.pdf
+2025-12-08 12:26:31,231 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69204613.pdf
+2025-12-08 12:26:31,303 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69204613.pdf
+2025-12-08 12:26:33,304 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-69204788.pdf
+2025-12-08 12:26:33,368 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-69204788.pdf
+2025-12-14 18:43:38,210 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2025-12-14 18:43:40,127 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71084233.pdf
+2025-12-14 18:43:40,657 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71084233.pdf
+2025-12-14 18:43:42,657 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71084402.pdf
+2025-12-14 18:43:42,725 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71084402.pdf
+2025-12-14 18:43:44,726 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71084571.pdf
+2025-12-14 18:43:45,265 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71084571.pdf
+2025-12-14 18:43:47,266 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71084718.pdf
+2025-12-14 18:43:47,334 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71084718.pdf
+2025-12-14 18:43:49,335 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71084775.pdf
+2025-12-14 18:43:49,415 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71084775.pdf
+2025-12-14 18:43:51,415 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71084809.pdf
+2025-12-14 18:43:51,481 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71084809.pdf
+2025-12-14 18:43:53,481 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71084849.pdf
+2025-12-14 18:43:53,620 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71084849.pdf
+2025-12-14 18:43:55,621 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71084893.pdf
+2025-12-14 18:43:55,689 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71084893.pdf
+2025-12-14 18:43:57,689 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71084970.pdf
+2025-12-14 18:43:57,765 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71084970.pdf
+2025-12-14 18:43:59,766 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085009.pdf
+2025-12-14 18:43:59,835 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085009.pdf
+2025-12-14 18:44:01,836 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085041.pdf
+2025-12-14 18:44:01,956 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085041.pdf
+2025-12-14 18:44:03,957 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085068.pdf
+2025-12-14 18:44:04,031 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085068.pdf
+2025-12-14 18:44:06,032 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085083.pdf
+2025-12-14 18:44:06,117 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085083.pdf
+2025-12-14 18:44:08,118 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085129.pdf
+2025-12-14 18:44:08,189 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085129.pdf
+2025-12-14 18:44:10,190 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085212.pdf
+2025-12-14 18:44:10,263 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085212.pdf
+2025-12-14 18:44:12,264 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085243.pdf
+2025-12-14 18:44:12,329 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085243.pdf
+2025-12-14 18:44:14,329 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085288.pdf
+2025-12-14 18:44:14,419 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085288.pdf
+2025-12-14 18:44:16,440 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085312.pdf
+2025-12-14 18:44:16,567 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085312.pdf
+2025-12-14 18:44:18,567 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085361.pdf
+2025-12-14 18:44:18,640 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085361.pdf
+2025-12-14 18:44:20,640 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085391.pdf
+2025-12-14 18:44:20,733 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085391.pdf
+2025-12-14 18:44:22,734 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085440.pdf
+2025-12-14 18:44:22,817 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085440.pdf
+2025-12-14 18:44:24,820 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085481.pdf
+2025-12-14 18:44:24,963 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085481.pdf
+2025-12-14 18:44:26,964 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085531.pdf
+2025-12-14 18:44:27,032 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085531.pdf
+2025-12-14 18:44:29,032 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085566.pdf
+2025-12-14 18:44:29,128 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085566.pdf
+2025-12-14 18:44:31,128 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085574.pdf
+2025-12-14 18:44:31,206 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085574.pdf
+2025-12-14 18:44:33,206 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085625.pdf
+2025-12-14 18:44:33,283 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085625.pdf
+2025-12-14 18:44:35,283 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-71085656.pdf
+2025-12-14 18:44:35,923 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-71085656.pdf
+2026-01-11 23:46:22,444 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-01-11 23:46:25,620 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954201.pdf
+2026-01-11 23:46:25,871 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954201.pdf
+2026-01-11 23:46:27,871 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954366.pdf
+2026-01-11 23:46:27,930 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954366.pdf
+2026-01-11 23:46:29,931 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954531.pdf
+2026-01-11 23:46:30,004 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954531.pdf
+2026-01-11 23:46:32,006 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954652.pdf
+2026-01-11 23:46:32,098 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954652.pdf
+2026-01-11 23:46:34,098 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954696.pdf
+2026-01-11 23:46:34,167 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954696.pdf
+2026-01-11 23:46:36,168 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954760.pdf
+2026-01-11 23:46:36,235 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954760.pdf
+2026-01-11 23:46:38,235 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954791.pdf
+2026-01-11 23:46:38,300 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954791.pdf
+2026-01-11 23:46:40,300 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954822.pdf
+2026-01-11 23:46:40,393 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954822.pdf
+2026-01-11 23:46:42,394 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954848.pdf
+2026-01-11 23:46:42,462 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954848.pdf
+2026-01-11 23:46:44,463 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954872.pdf
+2026-01-11 23:46:44,535 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954872.pdf
+2026-01-11 23:46:46,536 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954941.pdf
+2026-01-11 23:46:46,603 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954941.pdf
+2026-01-11 23:46:48,604 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954968.pdf
+2026-01-11 23:46:48,753 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954968.pdf
+2026-01-11 23:46:50,754 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955015.pdf
+2026-01-11 23:46:50,820 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955015.pdf
+2026-01-11 23:46:52,821 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955037.pdf
+2026-01-11 23:46:52,878 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955037.pdf
+2026-01-11 23:46:54,878 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955094.pdf
+2026-01-11 23:46:54,960 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955094.pdf
+2026-01-11 23:46:56,960 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955112.pdf
+2026-01-11 23:46:57,069 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955112.pdf
+2026-01-11 23:46:59,070 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955175.pdf
+2026-01-11 23:46:59,153 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955175.pdf
+2026-01-11 23:47:01,154 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955211.pdf
+2026-01-11 23:47:01,259 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955211.pdf
+2026-01-11 23:47:03,259 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955241.pdf
+2026-01-11 23:47:03,351 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955241.pdf
+2026-01-11 23:47:05,352 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955296.pdf
+2026-01-11 23:47:05,444 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955296.pdf
+2026-01-11 23:47:07,444 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955329.pdf
+2026-01-11 23:47:07,550 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955329.pdf
+2026-01-11 23:47:09,550 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955342.pdf
+2026-01-11 23:47:09,636 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955342.pdf
+2026-01-11 23:47:11,637 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955376.pdf
+2026-01-11 23:47:11,709 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955376.pdf
+2026-01-18 14:36:12,042 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-01-18 14:36:14,099 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954201.pdf
+2026-01-18 14:36:14,588 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954201.pdf
+2026-01-18 14:36:16,589 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954366.pdf
+2026-01-18 14:36:16,668 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954366.pdf
+2026-01-18 14:36:18,669 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954531.pdf
+2026-01-18 14:36:18,755 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954531.pdf
+2026-01-18 14:36:20,756 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954652.pdf
+2026-01-18 14:36:20,828 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954652.pdf
+2026-01-18 14:36:22,829 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954696.pdf
+2026-01-18 14:36:22,950 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954696.pdf
+2026-01-18 14:36:24,950 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954760.pdf
+2026-01-18 14:36:25,034 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954760.pdf
+2026-01-18 14:36:27,035 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954791.pdf
+2026-01-18 14:36:27,106 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954791.pdf
+2026-01-18 14:36:29,107 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954822.pdf
+2026-01-18 14:36:29,202 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954822.pdf
+2026-01-18 14:36:31,203 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954848.pdf
+2026-01-18 14:36:31,272 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954848.pdf
+2026-01-18 14:36:33,273 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954872.pdf
+2026-01-18 14:36:33,382 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954872.pdf
+2026-01-18 14:36:35,386 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954941.pdf
+2026-01-18 14:36:35,475 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954941.pdf
+2026-01-18 14:36:37,476 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954968.pdf
+2026-01-18 14:36:37,532 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954968.pdf
+2026-01-18 14:36:39,533 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955015.pdf
+2026-01-18 14:36:39,599 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955015.pdf
+2026-01-18 14:36:41,600 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955037.pdf
+2026-01-18 14:36:41,672 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955037.pdf
+2026-01-18 14:36:43,672 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955094.pdf
+2026-01-18 14:36:43,785 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955094.pdf
+2026-01-18 14:36:45,785 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955112.pdf
+2026-01-18 14:36:45,885 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955112.pdf
+2026-01-18 14:36:47,886 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955175.pdf
+2026-01-18 14:36:47,951 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955175.pdf
+2026-01-18 14:36:49,952 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955211.pdf
+2026-01-18 14:36:50,105 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955211.pdf
+2026-01-18 14:36:52,106 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955241.pdf
+2026-01-18 14:36:52,189 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955241.pdf
+2026-01-18 14:36:54,189 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955296.pdf
+2026-01-18 14:36:54,281 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955296.pdf
+2026-01-18 14:36:56,282 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955329.pdf
+2026-01-18 14:36:56,355 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955329.pdf
+2026-01-18 14:36:58,355 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955342.pdf
+2026-01-18 14:36:58,429 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955342.pdf
+2026-01-18 14:37:00,431 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955376.pdf
+2026-01-18 14:37:00,541 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955376.pdf
+2026-01-18 14:40:16,398 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-01-18 14:40:21,117 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954201.pdf
+2026-01-18 14:40:21,559 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954201.pdf
+2026-01-18 14:40:23,559 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954366.pdf
+2026-01-18 14:40:23,627 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954366.pdf
+2026-01-18 14:40:25,628 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954531.pdf
+2026-01-18 14:40:25,707 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954531.pdf
+2026-01-18 14:40:27,707 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954652.pdf
+2026-01-18 14:40:27,779 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954652.pdf
+2026-01-18 14:40:29,788 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954696.pdf
+2026-01-18 14:40:29,887 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954696.pdf
+2026-01-18 14:40:31,889 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954760.pdf
+2026-01-18 14:40:31,988 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954760.pdf
+2026-01-18 14:40:33,989 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954791.pdf
+2026-01-18 14:40:34,081 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954791.pdf
+2026-01-18 14:40:36,082 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954822.pdf
+2026-01-18 14:40:36,154 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954822.pdf
+2026-01-18 14:40:38,154 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954848.pdf
+2026-01-18 14:40:38,259 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954848.pdf
+2026-01-18 14:40:40,260 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954872.pdf
+2026-01-18 14:40:40,330 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954872.pdf
+2026-01-18 14:40:42,330 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954941.pdf
+2026-01-18 14:40:42,401 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954941.pdf
+2026-01-18 14:40:44,402 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78954968.pdf
+2026-01-18 14:40:44,473 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78954968.pdf
+2026-01-18 14:40:46,474 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955015.pdf
+2026-01-18 14:40:46,559 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955015.pdf
+2026-01-18 14:40:48,559 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955037.pdf
+2026-01-18 14:40:48,628 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955037.pdf
+2026-01-18 14:40:50,628 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955094.pdf
+2026-01-18 14:40:50,685 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955094.pdf
+2026-01-18 14:40:52,686 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955112.pdf
+2026-01-18 14:40:52,826 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955112.pdf
+2026-01-18 14:40:54,827 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955175.pdf
+2026-01-18 14:40:55,024 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955175.pdf
+2026-01-18 14:40:57,025 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955211.pdf
+2026-01-18 14:40:57,118 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955211.pdf
+2026-01-18 14:40:59,118 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955241.pdf
+2026-01-18 14:40:59,208 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955241.pdf
+2026-01-18 14:41:01,214 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955296.pdf
+2026-01-18 14:41:01,305 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955296.pdf
+2026-01-18 14:41:03,306 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955329.pdf
+2026-01-18 14:41:03,405 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955329.pdf
+2026-01-18 14:41:05,405 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955342.pdf
+2026-01-18 14:41:05,484 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955342.pdf
+2026-01-18 14:41:07,485 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-78955376.pdf
+2026-01-18 14:41:07,609 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-78955376.pdf
+2026-01-18 14:47:27,379 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-01-18 14:47:29,181 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80500314.pdf
+2026-01-18 14:47:29,672 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80500314.pdf
+2026-01-18 14:47:31,673 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80500540.pdf
+2026-01-18 14:47:31,742 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80500540.pdf
+2026-01-18 14:47:33,742 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80500663.pdf
+2026-01-18 14:47:33,816 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80500663.pdf
+2026-01-18 14:47:35,817 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80500753.pdf
+2026-01-18 14:47:35,955 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80500753.pdf
+2026-01-18 14:47:37,955 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80500812.pdf
+2026-01-18 14:47:38,033 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80500812.pdf
+2026-01-18 14:47:40,033 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80500892.pdf
+2026-01-18 14:47:40,131 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80500892.pdf
+2026-01-18 14:47:42,132 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80500996.pdf
+2026-01-18 14:47:42,229 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80500996.pdf
+2026-01-18 14:47:44,229 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501097.pdf
+2026-01-18 14:47:44,296 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501097.pdf
+2026-01-18 14:47:46,296 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501173.pdf
+2026-01-18 14:47:46,357 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501173.pdf
+2026-01-18 14:47:48,357 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501283.pdf
+2026-01-18 14:47:48,428 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501283.pdf
+2026-01-18 14:47:50,437 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501371.pdf
+2026-01-18 14:47:50,645 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501371.pdf
+2026-01-18 14:47:52,646 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501431.pdf
+2026-01-18 14:47:52,731 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501431.pdf
+2026-01-18 14:47:54,731 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501505.pdf
+2026-01-18 14:47:54,795 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501505.pdf
+2026-01-18 14:47:56,796 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501562.pdf
+2026-01-18 14:47:57,205 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501562.pdf
+2026-01-18 14:47:59,205 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501632.pdf
+2026-01-18 14:47:59,416 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501632.pdf
+2026-01-18 14:48:01,417 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501697.pdf
+2026-01-18 14:48:01,519 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501697.pdf
+2026-01-18 14:48:03,540 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501727.pdf
+2026-01-18 14:48:03,628 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501727.pdf
+2026-01-18 14:48:05,629 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501809.pdf
+2026-01-18 14:48:05,713 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501809.pdf
+2026-01-18 14:48:07,714 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80501883.pdf
+2026-01-18 14:48:07,774 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80501883.pdf
+2026-01-18 14:48:09,775 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80502010.pdf
+2026-01-18 14:48:09,845 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80502010.pdf
+2026-01-18 14:48:11,846 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-80502095.pdf
+2026-01-18 14:48:11,945 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-80502095.pdf
+2026-01-28 23:16:01,302 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-01-28 23:16:03,944 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-83515211.pdf
+2026-01-28 23:16:04,648 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-83515211.pdf
+2026-01-28 23:16:06,648 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-83516158.pdf
+2026-01-28 23:16:06,770 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-83516158.pdf
+2026-01-28 23:16:08,774 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-83516410.pdf
+2026-01-28 23:16:08,913 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-83516410.pdf
+2026-01-28 23:16:10,913 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-83516897.pdf
+2026-01-28 23:16:10,985 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-83516897.pdf
+2026-01-28 23:16:12,986 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-83517260.pdf
+2026-01-28 23:16:13,050 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-83517260.pdf
+2026-01-28 23:16:15,051 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-83517480.pdf
+2026-01-28 23:16:15,119 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-83517480.pdf
+2026-01-28 23:16:17,119 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-83517725.pdf
+2026-01-28 23:16:17,244 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-83517725.pdf
+2026-01-28 23:16:19,245 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-83518094.pdf
+2026-01-28 23:16:19,324 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-83518094.pdf
+2026-02-08 22:30:39,468 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-02-08 22:30:41,477 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845703.pdf
+2026-02-08 22:30:42,692 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845703.pdf
+2026-02-08 22:30:44,692 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845723.pdf
+2026-02-08 22:30:44,764 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845723.pdf
+2026-02-08 22:30:46,765 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845741.pdf
+2026-02-08 22:30:46,848 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845741.pdf
+2026-02-08 22:30:48,849 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845746.pdf
+2026-02-08 22:30:48,921 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845746.pdf
+2026-02-08 22:30:50,922 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845761.pdf
+2026-02-08 22:30:51,057 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845761.pdf
+2026-02-08 22:30:53,057 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845767.pdf
+2026-02-08 22:30:53,295 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845767.pdf
+2026-02-08 22:30:55,308 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845783.pdf
+2026-02-08 22:30:55,435 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845783.pdf
+2026-02-08 22:30:57,436 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845816.pdf
+2026-02-08 22:30:57,513 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845816.pdf
+2026-02-08 22:30:59,513 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845820.pdf
+2026-02-08 22:30:59,587 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845820.pdf
+2026-02-08 22:31:01,587 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845827.pdf
+2026-02-08 22:31:01,658 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845827.pdf
+2026-02-08 22:31:03,659 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845841.pdf
+2026-02-08 22:31:04,045 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845841.pdf
+2026-02-08 22:31:06,045 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845848.pdf
+2026-02-08 22:31:06,163 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845848.pdf
+2026-02-08 22:31:08,164 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845864.pdf
+2026-02-08 22:31:08,233 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845864.pdf
+2026-02-08 22:31:10,234 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845883.pdf
+2026-02-08 22:31:10,297 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845883.pdf
+2026-02-08 22:31:12,297 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845888.pdf
+2026-02-08 22:31:12,382 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845888.pdf
+2026-02-08 22:31:14,383 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845910.pdf
+2026-02-08 22:31:14,469 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845910.pdf
+2026-02-08 22:31:16,469 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-85845915.pdf
+2026-02-08 22:31:16,558 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-85845915.pdf
+2026-02-15 20:07:37,597 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-02-15 20:07:40,052 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680051.pdf
+2026-02-15 20:07:41,802 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680051.pdf
+2026-02-15 20:07:43,802 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680105.pdf
+2026-02-15 20:07:43,864 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680105.pdf
+2026-02-15 20:07:45,865 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680144.pdf
+2026-02-15 20:07:46,045 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680144.pdf
+2026-02-15 20:07:48,046 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680164.pdf
+2026-02-15 20:07:48,112 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680164.pdf
+2026-02-15 20:07:50,113 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680206.pdf
+2026-02-15 20:07:50,183 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680206.pdf
+2026-02-15 20:07:52,183 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680259.pdf
+2026-02-15 20:07:52,251 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680259.pdf
+2026-02-15 20:07:54,252 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680270.pdf
+2026-02-15 20:07:55,844 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680270.pdf
+2026-02-15 20:07:57,844 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680306.pdf
+2026-02-15 20:07:57,918 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680306.pdf
+2026-02-15 20:07:59,918 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680343.pdf
+2026-02-15 20:08:00,011 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680343.pdf
+2026-02-15 20:08:02,012 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680374.pdf
+2026-02-15 20:08:02,079 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680374.pdf
+2026-02-15 20:08:04,080 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680400.pdf
+2026-02-15 20:08:04,806 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680400.pdf
+2026-02-15 20:08:06,806 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680427.pdf
+2026-02-15 20:08:06,869 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680427.pdf
+2026-02-15 20:08:08,870 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680452.pdf
+2026-02-15 20:08:13,515 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680452.pdf
+2026-02-15 20:08:15,515 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680481.pdf
+2026-02-15 20:08:15,583 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680481.pdf
+2026-02-15 20:08:17,584 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680496.pdf
+2026-02-15 20:08:17,653 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680496.pdf
+2026-02-15 20:08:19,654 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680531.pdf
+2026-02-15 20:08:20,283 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680531.pdf
+2026-02-15 20:58:36,120 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-02-15 20:58:38,258 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680051.pdf
+2026-02-15 20:58:39,912 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680051.pdf
+2026-02-15 20:58:41,912 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680105.pdf
+2026-02-15 20:58:42,027 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680105.pdf
+2026-02-15 20:58:44,027 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680144.pdf
+2026-02-15 20:58:44,185 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680144.pdf
+2026-02-15 20:58:46,186 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680164.pdf
+2026-02-15 20:58:46,247 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680164.pdf
+2026-02-15 20:58:48,248 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680206.pdf
+2026-02-15 20:58:48,315 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680206.pdf
+2026-02-15 20:58:50,316 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680259.pdf
+2026-02-15 20:58:50,387 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680259.pdf
+2026-02-15 20:58:52,388 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680270.pdf
+2026-02-15 20:58:52,593 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680270.pdf
+2026-02-15 20:58:54,593 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680306.pdf
+2026-02-15 20:58:54,727 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680306.pdf
+2026-02-15 20:58:56,728 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680343.pdf
+2026-02-15 20:58:56,813 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680343.pdf
+2026-02-15 20:58:58,814 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680374.pdf
+2026-02-15 20:58:58,950 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680374.pdf
+2026-02-15 20:59:00,950 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680400.pdf
+2026-02-15 20:59:01,029 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680400.pdf
+2026-02-15 20:59:03,030 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680427.pdf
+2026-02-15 20:59:03,092 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680427.pdf
+2026-02-15 20:59:05,093 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680452.pdf
+2026-02-15 20:59:05,172 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680452.pdf
+2026-02-15 20:59:07,175 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680481.pdf
+2026-02-15 20:59:07,335 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680481.pdf
+2026-02-15 20:59:09,335 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680496.pdf
+2026-02-15 20:59:09,420 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680496.pdf
+2026-02-15 20:59:11,421 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-87680531.pdf
+2026-02-15 20:59:11,717 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-87680531.pdf
+2026-02-22 15:22:35,316 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-02-22 15:22:36,881 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89285571.pdf
+2026-02-22 15:22:37,380 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89285571.pdf
+2026-02-22 15:22:39,380 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89285760.pdf
+2026-02-22 15:22:39,441 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89285760.pdf
+2026-02-22 15:22:41,441 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89285875.pdf
+2026-02-22 15:22:41,507 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89285875.pdf
+2026-02-22 15:22:43,508 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89285917.pdf
+2026-02-22 15:22:43,565 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89285917.pdf
+2026-02-22 15:22:45,566 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89285945.pdf
+2026-02-22 15:22:45,631 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89285945.pdf
+2026-02-22 15:22:47,632 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89285975.pdf
+2026-02-22 15:22:47,700 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89285975.pdf
+2026-02-22 15:22:49,700 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89285995.pdf
+2026-02-22 15:22:49,785 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89285995.pdf
+2026-02-22 15:22:51,785 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89286054.pdf
+2026-02-22 15:22:51,854 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89286054.pdf
+2026-02-22 15:22:53,854 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89286078.pdf
+2026-02-22 15:22:53,921 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89286078.pdf
+2026-02-22 15:22:55,921 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89286100.pdf
+2026-02-22 15:22:56,049 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89286100.pdf
+2026-02-22 15:22:58,049 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89286129.pdf
+2026-02-22 15:22:58,143 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89286129.pdf
+2026-02-22 15:23:00,144 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89286149.pdf
+2026-02-22 15:23:00,207 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89286149.pdf
+2026-02-22 15:23:02,207 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89286204.pdf
+2026-02-22 15:23:02,282 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89286204.pdf
+2026-02-22 15:23:04,282 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89286253.pdf
+2026-02-22 15:23:04,674 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89286253.pdf
+2026-02-22 15:23:06,674 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-89286289.pdf
+2026-02-22 15:23:06,737 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-89286289.pdf
+2026-03-09 13:21:07,200 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-03-09 13:21:08,686 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93098397.pdf
+2026-03-09 13:21:09,312 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93098397.pdf
+2026-03-09 13:21:11,313 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101442.pdf
+2026-03-09 13:21:11,511 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101442.pdf
+2026-03-09 13:21:13,512 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101470.pdf
+2026-03-09 13:21:13,856 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101470.pdf
+2026-03-09 13:21:15,857 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101489.pdf
+2026-03-09 13:21:16,032 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101489.pdf
+2026-03-09 13:21:18,032 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101519.pdf
+2026-03-09 13:21:18,091 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101519.pdf
+2026-03-09 13:21:20,091 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101570.pdf
+2026-03-09 13:21:20,157 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101570.pdf
+2026-03-09 13:21:22,158 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101592.pdf
+2026-03-09 13:21:22,223 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101592.pdf
+2026-03-09 13:21:24,223 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101630.pdf
+2026-03-09 13:21:24,319 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101630.pdf
+2026-03-09 13:21:26,319 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101653.pdf
+2026-03-09 13:21:26,387 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101653.pdf
+2026-03-09 13:21:28,388 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101682.pdf
+2026-03-09 13:21:28,453 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101682.pdf
+2026-03-09 13:21:30,453 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101710.pdf
+2026-03-09 13:21:30,708 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101710.pdf
+2026-03-09 13:21:32,708 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101777.pdf
+2026-03-09 13:21:32,784 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101777.pdf
+2026-03-09 13:21:34,784 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101822.pdf
+2026-03-09 13:21:34,859 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101822.pdf
+2026-03-09 13:21:36,860 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101860.pdf
+2026-03-09 13:21:36,926 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101860.pdf
+2026-03-09 13:21:38,927 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101901.pdf
+2026-03-09 13:21:38,997 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101901.pdf
+2026-03-09 13:21:40,998 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101958.pdf
+2026-03-09 13:21:41,054 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101958.pdf
+2026-03-09 13:21:43,055 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93101976.pdf
+2026-03-09 13:21:43,116 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93101976.pdf
+2026-03-09 13:21:45,116 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93102028.pdf
+2026-03-09 13:21:45,177 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93102028.pdf
+2026-03-09 13:21:47,177 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93102060.pdf
+2026-03-09 13:21:47,266 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93102060.pdf
+2026-03-09 13:21:49,268 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-93102095.pdf
+2026-03-09 13:21:49,415 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-93102095.pdf
+2026-03-14 23:57:30,105 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-03-14 23:57:31,901 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217349.pdf
+2026-03-14 23:57:32,338 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217349.pdf
+2026-03-14 23:57:34,339 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217367.pdf
+2026-03-14 23:57:34,421 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217367.pdf
+2026-03-14 23:57:36,422 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217402.pdf
+2026-03-14 23:57:36,488 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217402.pdf
+2026-03-14 23:57:38,488 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217435.pdf
+2026-03-14 23:57:38,549 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217435.pdf
+2026-03-14 23:57:40,549 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217445.pdf
+2026-03-14 23:57:40,619 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217445.pdf
+2026-03-14 23:57:42,681 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217469.pdf
+2026-03-14 23:57:42,748 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217469.pdf
+2026-03-14 23:57:44,749 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217485.pdf
+2026-03-14 23:57:44,902 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217485.pdf
+2026-03-14 23:57:46,903 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217511.pdf
+2026-03-14 23:57:46,975 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217511.pdf
+2026-03-14 23:57:48,976 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217541.pdf
+2026-03-14 23:57:49,051 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217541.pdf
+2026-03-14 23:57:51,052 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217554.pdf
+2026-03-14 23:57:51,146 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217554.pdf
+2026-03-14 23:57:53,147 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217585.pdf
+2026-03-14 23:57:53,215 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217585.pdf
+2026-03-14 23:57:55,216 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217612.pdf
+2026-03-14 23:57:55,281 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217612.pdf
+2026-03-14 23:57:57,282 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217646.pdf
+2026-03-14 23:57:57,381 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217646.pdf
+2026-03-14 23:57:59,381 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217686.pdf
+2026-03-14 23:57:59,480 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217686.pdf
+2026-03-14 23:58:01,480 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-95217715.pdf
+2026-03-14 23:58:01,562 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-95217715.pdf
+2026-03-29 15:24:26,847 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-03-29 15:24:28,538 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-99830658.pdf
+2026-03-29 15:24:29,002 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-99830658.pdf
+2026-03-29 15:24:31,010 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-99830826.pdf
+2026-03-29 15:24:31,109 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-99830826.pdf
+2026-03-29 15:24:33,110 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-99830909.pdf
+2026-03-29 15:24:33,192 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-99830909.pdf
+2026-03-29 15:24:35,193 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-99831054.pdf
+2026-03-29 15:24:35,258 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-99831054.pdf
+2026-03-29 15:24:37,258 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-99831160.pdf
+2026-03-29 15:24:37,319 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-99831160.pdf
+2026-03-29 15:24:39,319 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-99831454.pdf
+2026-03-29 15:24:39,389 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-99831454.pdf
+2026-03-29 15:24:41,390 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-99831586.pdf
+2026-03-29 15:24:41,453 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-99831586.pdf
+2026-03-29 15:24:43,454 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-99831847.pdf
+2026-03-29 15:24:43,509 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-99831847.pdf
+2026-03-29 15:24:45,510 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-99832031.pdf
+2026-03-29 15:24:45,575 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-99832031.pdf
+2026-03-29 15:24:47,575 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-99832214.pdf
+2026-03-29 15:24:47,643 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-99832214.pdf
+2026-04-11 14:39:57,166 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-04-11 14:39:59,260 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12298674.pdf
+2026-04-11 14:40:00,943 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12298674.pdf
+2026-04-11 14:40:02,944 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12300135.pdf
+2026-04-11 14:40:03,004 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12300135.pdf
+2026-04-11 14:40:05,004 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12300963.pdf
+2026-04-11 14:40:05,066 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12300963.pdf
+2026-04-11 14:40:07,066 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12301569.pdf
+2026-04-11 14:40:07,128 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12301569.pdf
+2026-04-11 14:40:09,129 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12303114.pdf
+2026-04-11 14:40:09,194 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12303114.pdf
+2026-04-11 14:40:11,194 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12303429.pdf
+2026-04-11 14:40:11,258 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12303429.pdf
+2026-04-11 14:40:13,259 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12303969.pdf
+2026-04-11 14:40:13,319 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12303969.pdf
+2026-04-11 14:40:15,319 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12304163.pdf
+2026-04-11 14:40:15,382 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12304163.pdf
+2026-04-11 14:40:17,383 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12304375.pdf
+2026-04-11 14:40:17,447 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12304375.pdf
+2026-04-11 14:40:19,448 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12304617.pdf
+2026-04-11 14:40:19,524 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12304617.pdf
+2026-04-11 14:40:21,525 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12304793.pdf
+2026-04-11 14:40:21,587 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12304793.pdf
+2026-04-11 14:40:23,588 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12305030.pdf
+2026-04-11 14:40:23,647 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12305030.pdf
+2026-04-11 14:40:25,647 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12305702.pdf
+2026-04-11 14:40:25,766 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12305702.pdf
+2026-04-11 14:40:27,767 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12305854.pdf
+2026-04-11 14:40:27,831 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12305854.pdf
+2026-04-11 14:40:29,831 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12306010.pdf
+2026-04-11 14:40:30,007 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12306010.pdf
+2026-04-11 14:40:32,008 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12306246.pdf
+2026-04-11 14:40:32,110 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12306246.pdf
+2026-04-11 14:40:34,111 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12306532.pdf
+2026-04-11 14:40:34,263 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12306532.pdf
+2026-04-11 14:40:36,264 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12307239.pdf
+2026-04-11 14:40:36,325 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12307239.pdf
+2026-04-11 14:40:38,325 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12307701.pdf
+2026-04-11 14:40:38,386 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12307701.pdf
+2026-04-11 14:40:40,387 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12308714.pdf
+2026-04-11 14:40:40,446 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12308714.pdf
+2026-04-11 14:40:42,449 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12308980.pdf
+2026-04-11 14:40:42,545 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12308980.pdf
+2026-04-11 14:40:44,545 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12348959.pdf
+2026-04-11 14:40:44,743 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12348959.pdf
+2026-04-11 14:40:46,744 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12349061.pdf
+2026-04-11 14:40:46,828 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12349061.pdf
+2026-04-11 14:40:48,829 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-12349123.pdf
+2026-04-11 14:40:48,906 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-12349123.pdf
+2026-04-20 23:34:41,811 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-04-20 23:34:43,242 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314155.pdf
+2026-04-20 23:34:43,884 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314155.pdf
+2026-04-20 23:34:45,884 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314160.pdf
+2026-04-20 23:34:45,948 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314160.pdf
+2026-04-20 23:34:47,949 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314164.pdf
+2026-04-20 23:34:48,017 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314164.pdf
+2026-04-20 23:34:50,018 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314186.pdf
+2026-04-20 23:34:50,086 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314186.pdf
+2026-04-20 23:34:52,087 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314188.pdf
+2026-04-20 23:34:52,154 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314188.pdf
+2026-04-20 23:34:54,155 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314190.pdf
+2026-04-20 23:34:54,221 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314190.pdf
+2026-04-20 23:34:56,221 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314192.pdf
+2026-04-20 23:34:56,409 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314192.pdf
+2026-04-20 23:34:58,410 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314194.pdf
+2026-04-20 23:34:58,484 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314194.pdf
+2026-04-20 23:35:00,485 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314217.pdf
+2026-04-20 23:35:00,554 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314217.pdf
+2026-04-20 23:35:02,555 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314222.pdf
+2026-04-20 23:35:02,662 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314222.pdf
+2026-04-20 23:35:04,663 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314224.pdf
+2026-04-20 23:35:04,720 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314224.pdf
+2026-04-20 23:35:06,720 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314247.pdf
+2026-04-20 23:35:06,845 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314247.pdf
+2026-04-20 23:35:08,846 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314248.pdf
+2026-04-20 23:35:08,907 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314248.pdf
+2026-04-20 23:35:10,907 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314250.pdf
+2026-04-20 23:35:10,972 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314250.pdf
+2026-04-20 23:35:12,973 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314253.pdf
+2026-04-20 23:35:13,037 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314253.pdf
+2026-04-20 23:35:15,038 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-14314286.pdf
+2026-04-20 23:35:15,126 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-14314286.pdf
+2026-04-27 00:17:55,854 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-04-27 00:17:57,184 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-15494220.pdf
+2026-04-27 00:17:57,920 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-15494220.pdf
+2026-04-27 00:17:59,920 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-15494481.pdf
+2026-04-27 00:18:00,004 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-15494481.pdf
+2026-04-27 00:18:02,004 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-15494549.pdf
+2026-04-27 00:18:02,068 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-15494549.pdf
+2026-04-27 00:18:04,068 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-15494610.pdf
+2026-04-27 00:18:04,144 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-15494610.pdf
+2026-04-27 00:18:06,145 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-15494656.pdf
+2026-04-27 00:18:06,230 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-15494656.pdf
+2026-04-27 00:18:08,231 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-15494702.pdf
+2026-04-27 00:18:08,398 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-15494702.pdf
+2026-04-27 00:18:10,399 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-15494771.pdf
+2026-04-27 00:18:10,469 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-15494771.pdf
+2026-04-27 00:18:12,470 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-15494857.pdf
+2026-04-27 00:18:12,547 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-15494857.pdf
+2026-04-27 00:18:14,547 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-15494939.pdf
+2026-04-27 00:18:14,652 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-15494939.pdf
+2026-05-10 14:38:01,519 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-05-10 14:38:04,032 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18614769.pdf
+2026-05-10 14:38:05,165 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18614769.pdf
+2026-05-10 14:38:07,165 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18614800.pdf
+2026-05-10 14:38:07,239 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18614800.pdf
+2026-05-10 14:38:09,240 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18614833.pdf
+2026-05-10 14:38:09,326 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18614833.pdf
+2026-05-10 14:38:11,327 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18614856.pdf
+2026-05-10 14:38:11,403 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18614856.pdf
+2026-05-10 14:38:13,403 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18614869.pdf
+2026-05-10 14:38:13,590 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18614869.pdf
+2026-05-10 14:38:15,591 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18614896.pdf
+2026-05-10 14:38:15,671 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18614896.pdf
+2026-05-10 14:38:17,671 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18614919.pdf
+2026-05-10 14:38:17,759 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18614919.pdf
+2026-05-10 14:38:19,760 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18614946.pdf
+2026-05-10 14:38:19,848 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18614946.pdf
+2026-05-10 14:38:21,849 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18614973.pdf
+2026-05-10 14:38:21,938 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18614973.pdf
+2026-05-10 14:38:23,942 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18614991.pdf
+2026-05-10 14:38:24,072 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18614991.pdf
+2026-05-10 14:38:26,073 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18615022.pdf
+2026-05-10 14:38:26,255 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18615022.pdf
+2026-05-10 14:38:28,256 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18615033.pdf
+2026-05-10 14:38:28,343 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18615033.pdf
+2026-05-10 14:38:30,344 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18615058.pdf
+2026-05-10 14:38:30,477 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18615058.pdf
+2026-05-10 14:38:32,477 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18615078.pdf
+2026-05-10 14:38:32,629 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18615078.pdf
+2026-05-10 14:38:34,629 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18615096.pdf
+2026-05-10 14:38:34,727 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18615096.pdf
+2026-05-10 14:38:36,727 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18615126.pdf
+2026-05-10 14:38:36,801 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18615126.pdf
+2026-05-10 14:38:38,802 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18615172.pdf
+2026-05-10 14:38:38,879 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18615172.pdf
+2026-05-10 14:38:40,879 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-18615235.pdf
+2026-05-10 14:38:40,952 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-18615235.pdf
+2026-05-17 14:25:56,236 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-05-17 14:25:58,598 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19769867.pdf
+2026-05-17 14:25:59,577 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19769867.pdf
+2026-05-17 14:26:01,578 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19769910.pdf
+2026-05-17 14:26:01,644 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19769910.pdf
+2026-05-17 14:26:03,644 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19769915.pdf
+2026-05-17 14:26:03,724 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19769915.pdf
+2026-05-17 14:26:05,726 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19769941.pdf
+2026-05-17 14:26:05,853 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19769941.pdf
+2026-05-17 14:26:07,853 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19769970.pdf
+2026-05-17 14:26:07,926 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19769970.pdf
+2026-05-17 14:26:09,926 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19769975.pdf
+2026-05-17 14:26:10,010 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19769975.pdf
+2026-05-17 14:26:12,010 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19769994.pdf
+2026-05-17 14:26:12,076 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19769994.pdf
+2026-05-17 14:26:14,077 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770028.pdf
+2026-05-17 14:26:14,233 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770028.pdf
+2026-05-17 14:26:16,234 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770047.pdf
+2026-05-17 14:26:16,313 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770047.pdf
+2026-05-17 14:26:18,313 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770053.pdf
+2026-05-17 14:26:18,445 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770053.pdf
+2026-05-17 14:26:20,445 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770076.pdf
+2026-05-17 14:26:20,622 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770076.pdf
+2026-05-17 14:26:22,622 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770097.pdf
+2026-05-17 14:26:22,685 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770097.pdf
+2026-05-17 14:26:24,686 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770103.pdf
+2026-05-17 14:26:24,758 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770103.pdf
+2026-05-17 14:26:26,758 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770122.pdf
+2026-05-17 14:26:26,829 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770122.pdf
+2026-05-17 14:26:28,829 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770139.pdf
+2026-05-17 14:26:28,924 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770139.pdf
+2026-05-17 14:26:30,924 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770146.pdf
+2026-05-17 14:26:30,995 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770146.pdf
+2026-05-17 14:26:32,995 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770173.pdf
+2026-05-17 14:26:33,120 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770173.pdf
+2026-05-17 14:26:35,121 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770191.pdf
+2026-05-17 14:26:35,220 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770191.pdf
+2026-05-17 14:26:37,220 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770208.pdf
+2026-05-17 14:26:37,319 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770208.pdf
+2026-05-17 14:26:39,320 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\PrmPayRcpt-19770218.pdf
+2026-05-17 14:26:39,383 - INFO - Print command sent successfully for files_to_print\PrmPayRcpt-19770218.pdf
+2026-06-07 15:51:18,994 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-06-07 15:51:22,124 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748187.pdf
+2026-06-07 15:51:26,210 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748187.pdf
+2026-06-07 15:51:28,212 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748359.pdf
+2026-06-07 15:51:28,338 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748359.pdf
+2026-06-07 15:51:30,338 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748433.pdf
+2026-06-07 15:51:30,511 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748433.pdf
+2026-06-07 15:51:32,515 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748477.pdf
+2026-06-07 15:51:32,928 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748477.pdf
+2026-06-07 15:51:34,928 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748565.pdf
+2026-06-07 15:51:35,175 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748565.pdf
+2026-06-07 15:51:37,176 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748705.pdf
+2026-06-07 15:51:37,253 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748705.pdf
+2026-06-07 15:51:39,254 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748746.pdf
+2026-06-07 15:51:39,321 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748746.pdf
+2026-06-07 15:51:41,322 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748816.pdf
+2026-06-07 15:51:41,848 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748816.pdf
+2026-06-07 15:51:43,849 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748841.pdf
+2026-06-07 15:51:44,230 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748841.pdf
+2026-06-07 15:51:46,234 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748898.pdf
+2026-06-07 15:51:46,474 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748898.pdf
+2026-06-07 15:51:48,474 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94748953.pdf
+2026-06-07 15:51:48,534 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94748953.pdf
+2026-06-07 15:51:50,535 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\Renewal Receipt-94749004.pdf
+2026-06-07 15:51:50,599 - INFO - Print command sent successfully for files_to_print\Renewal Receipt-94749004.pdf
+2026-06-14 15:01:53,781 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-06-14 15:01:55,284 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\021583ac-6b53-4340-8a7e-dcb66732d36d.pdf
+2026-06-14 15:01:56,058 - INFO - Print command sent successfully for files_to_print\021583ac-6b53-4340-8a7e-dcb66732d36d.pdf
+2026-06-14 15:01:58,059 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0f32c036-3ddf-4795-bd0d-39b068d40eeb.pdf
+2026-06-14 15:01:58,120 - INFO - Print command sent successfully for files_to_print\0f32c036-3ddf-4795-bd0d-39b068d40eeb.pdf
+2026-06-14 15:02:00,121 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\18ea949f-1d13-4431-8cb4-7d4b84b73a7a.pdf
+2026-06-14 15:02:00,186 - INFO - Print command sent successfully for files_to_print\18ea949f-1d13-4431-8cb4-7d4b84b73a7a.pdf
+2026-06-14 15:02:02,187 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1c24f5ed-fb35-4f63-b750-888f1bad5b7e.pdf
+2026-06-14 15:02:02,253 - INFO - Print command sent successfully for files_to_print\1c24f5ed-fb35-4f63-b750-888f1bad5b7e.pdf
+2026-06-14 15:02:04,254 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1e289f90-74db-4ad9-89fd-e8d022989f3a.pdf
+2026-06-14 15:02:04,312 - INFO - Print command sent successfully for files_to_print\1e289f90-74db-4ad9-89fd-e8d022989f3a.pdf
+2026-06-14 15:02:06,361 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\27dde2d4-c4b8-48ec-953f-36ea4370dd8a.pdf
+2026-06-14 15:02:06,422 - INFO - Print command sent successfully for files_to_print\27dde2d4-c4b8-48ec-953f-36ea4370dd8a.pdf
+2026-06-14 15:02:08,423 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2a094d00-aae6-4317-b6be-d54c66bd72ed.pdf
+2026-06-14 15:02:08,487 - INFO - Print command sent successfully for files_to_print\2a094d00-aae6-4317-b6be-d54c66bd72ed.pdf
+2026-06-14 15:02:10,488 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2abc4ffe-d882-458b-badf-7c2b22cb1b6a.pdf
+2026-06-14 15:02:10,548 - INFO - Print command sent successfully for files_to_print\2abc4ffe-d882-458b-badf-7c2b22cb1b6a.pdf
+2026-06-14 15:02:12,549 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2e7422ef-ff1f-4b2d-a7b0-3490c15de0f2.pdf
+2026-06-14 15:02:12,626 - INFO - Print command sent successfully for files_to_print\2e7422ef-ff1f-4b2d-a7b0-3490c15de0f2.pdf
+2026-06-14 15:02:14,626 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2f0a4009-af0e-4939-a7a4-4bffce5ee3c3.pdf
+2026-06-14 15:02:14,722 - INFO - Print command sent successfully for files_to_print\2f0a4009-af0e-4939-a7a4-4bffce5ee3c3.pdf
+2026-06-14 15:02:16,722 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\3d1e9091-c2f4-4cca-809f-52488d6be994.pdf
+2026-06-14 15:02:16,793 - INFO - Print command sent successfully for files_to_print\3d1e9091-c2f4-4cca-809f-52488d6be994.pdf
+2026-06-14 15:02:18,793 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\3e771ac7-48f6-4425-9fb6-097f627042bd.pdf
+2026-06-14 15:02:18,865 - INFO - Print command sent successfully for files_to_print\3e771ac7-48f6-4425-9fb6-097f627042bd.pdf
+2026-06-14 15:02:20,866 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\52746e11-52bc-49a5-9b08-10b7ed08bb71.pdf
+2026-06-14 15:02:20,976 - INFO - Print command sent successfully for files_to_print\52746e11-52bc-49a5-9b08-10b7ed08bb71.pdf
+2026-06-14 15:02:22,976 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\6f82a52d-909d-4781-9bc3-9d655ab119a0.pdf
+2026-06-14 15:02:23,064 - INFO - Print command sent successfully for files_to_print\6f82a52d-909d-4781-9bc3-9d655ab119a0.pdf
+2026-06-14 15:02:25,065 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\8afdb850-8eb4-4dcb-8078-b5d072bea24d.pdf
+2026-06-14 15:02:25,137 - INFO - Print command sent successfully for files_to_print\8afdb850-8eb4-4dcb-8078-b5d072bea24d.pdf
+2026-06-14 15:02:27,137 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\a749f8b6-4469-4668-94a7-f4b64ea78f18.pdf
+2026-06-14 15:02:27,224 - INFO - Print command sent successfully for files_to_print\a749f8b6-4469-4668-94a7-f4b64ea78f18.pdf
+2026-06-14 15:02:29,225 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ad748c33-a798-46c8-9a16-f949f522482a.pdf
+2026-06-14 15:02:29,307 - INFO - Print command sent successfully for files_to_print\ad748c33-a798-46c8-9a16-f949f522482a.pdf
+2026-06-14 15:02:31,308 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ae24194f-3522-4d3f-ab35-6ef356e4339b.pdf
+2026-06-14 15:02:31,486 - INFO - Print command sent successfully for files_to_print\ae24194f-3522-4d3f-ab35-6ef356e4339b.pdf
+2026-06-14 15:02:33,487 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b07182bd-a2bf-410a-ae54-1de90028d09a.pdf
+2026-06-14 15:02:33,570 - INFO - Print command sent successfully for files_to_print\b07182bd-a2bf-410a-ae54-1de90028d09a.pdf
+2026-06-14 15:02:35,570 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b401802b-d105-4767-af2f-c82da04b4f77.pdf
+2026-06-14 15:02:35,665 - INFO - Print command sent successfully for files_to_print\b401802b-d105-4767-af2f-c82da04b4f77.pdf
+2026-06-14 15:02:37,669 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b6bd69e7-034f-4661-9fd4-164ca837121c.pdf
+2026-06-14 15:02:38,004 - INFO - Print command sent successfully for files_to_print\b6bd69e7-034f-4661-9fd4-164ca837121c.pdf
+2026-06-14 15:02:40,071 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\c3c0801b-1034-44e5-b6f9-517948097d34.pdf
+2026-06-14 15:02:40,136 - INFO - Print command sent successfully for files_to_print\c3c0801b-1034-44e5-b6f9-517948097d34.pdf
+2026-06-14 15:02:42,137 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\de21dc7d-3ac5-48a8-9fef-d2a55c66a3f5.pdf
+2026-06-14 15:02:42,238 - INFO - Print command sent successfully for files_to_print\de21dc7d-3ac5-48a8-9fef-d2a55c66a3f5.pdf
+2026-06-14 15:02:44,239 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f06431bc-e349-4e75-a92e-25e8d9af479f.pdf
+2026-06-14 15:02:44,461 - INFO - Print command sent successfully for files_to_print\f06431bc-e349-4e75-a92e-25e8d9af479f.pdf
+2026-06-14 15:02:46,463 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f1a8179c-085c-4995-8bb7-de8e61986c95.pdf
+2026-06-14 15:02:46,562 - INFO - Print command sent successfully for files_to_print\f1a8179c-085c-4995-8bb7-de8e61986c95.pdf
+2026-06-14 15:02:48,563 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f582d018-28dc-4ff2-8f8a-a7b188ffaf64.pdf
+2026-06-14 15:02:48,642 - INFO - Print command sent successfully for files_to_print\f582d018-28dc-4ff2-8f8a-a7b188ffaf64.pdf
+2026-06-14 15:02:50,659 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\fb4dfd89-f950-4d01-9824-bfe117dfc39c.pdf
+2026-06-14 15:02:50,793 - INFO - Print command sent successfully for files_to_print\fb4dfd89-f950-4d01-9824-bfe117dfc39c.pdf
+2026-06-22 00:17:07,899 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-06-22 00:17:10,383 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\07a24904-56bb-4e6e-85ac-8f0b48c2b3c7.pdf
+2026-06-22 00:17:12,605 - INFO - Print command sent successfully for files_to_print\07a24904-56bb-4e6e-85ac-8f0b48c2b3c7.pdf
+2026-06-22 00:17:14,606 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1809f61f-7ddc-469a-8257-9fe7465cacd3.pdf
+2026-06-22 00:17:14,678 - INFO - Print command sent successfully for files_to_print\1809f61f-7ddc-469a-8257-9fe7465cacd3.pdf
+2026-06-22 00:17:16,679 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\41711795-8288-4f1b-9201-48737fa67649.pdf
+2026-06-22 00:17:16,761 - INFO - Print command sent successfully for files_to_print\41711795-8288-4f1b-9201-48737fa67649.pdf
+2026-06-22 00:17:18,762 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4d3bd44d-a361-4c48-ba3f-ef010c291994.pdf
+2026-06-22 00:17:18,823 - INFO - Print command sent successfully for files_to_print\4d3bd44d-a361-4c48-ba3f-ef010c291994.pdf
+2026-06-22 00:17:20,824 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\565cb386-a761-46c2-b844-e3579d586505.pdf
+2026-06-22 00:17:20,905 - INFO - Print command sent successfully for files_to_print\565cb386-a761-46c2-b844-e3579d586505.pdf
+2026-06-22 00:17:22,906 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\8c01b6c7-4185-4db9-9aee-b6874f1f933b.pdf
+2026-06-22 00:17:22,971 - INFO - Print command sent successfully for files_to_print\8c01b6c7-4185-4db9-9aee-b6874f1f933b.pdf
+2026-06-22 00:17:24,971 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\bc21fb53-a7c3-49e1-957e-ed64a59384fa.pdf
+2026-06-22 00:17:25,029 - INFO - Print command sent successfully for files_to_print\bc21fb53-a7c3-49e1-957e-ed64a59384fa.pdf
+2026-07-07 00:06:46,471 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-07-07 00:06:48,022 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1c03d8b0-b46e-47f0-87f6-495323798899.pdf
+2026-07-07 00:06:48,755 - INFO - Print command sent successfully for files_to_print\1c03d8b0-b46e-47f0-87f6-495323798899.pdf
+2026-07-07 00:06:50,756 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4c95a62c-1039-4e14-a218-8da6f484141c.pdf
+2026-07-07 00:06:50,831 - INFO - Print command sent successfully for files_to_print\4c95a62c-1039-4e14-a218-8da6f484141c.pdf
+2026-07-07 00:06:52,975 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4cb4393a-5c24-4b40-bb79-a806f05a4de0.pdf
+2026-07-07 00:06:53,053 - INFO - Print command sent successfully for files_to_print\4cb4393a-5c24-4b40-bb79-a806f05a4de0.pdf
+2026-07-07 00:06:55,053 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\5aae5e77-ea7b-4f67-8c93-7f112f22154c.pdf
+2026-07-07 00:06:55,120 - INFO - Print command sent successfully for files_to_print\5aae5e77-ea7b-4f67-8c93-7f112f22154c.pdf
+2026-07-07 00:06:57,120 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\5d43ff89-092d-44ff-8c25-9d2ef2d9cd89.pdf
+2026-07-07 00:06:57,185 - INFO - Print command sent successfully for files_to_print\5d43ff89-092d-44ff-8c25-9d2ef2d9cd89.pdf
+2026-07-07 00:06:59,186 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\6c1ab466-e6af-441b-8bea-b7c64519508f.pdf
+2026-07-07 00:06:59,253 - INFO - Print command sent successfully for files_to_print\6c1ab466-e6af-441b-8bea-b7c64519508f.pdf
+2026-07-07 00:07:01,254 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\a92f5086-a2b3-42c8-8037-7acde0462a55.pdf
+2026-07-07 00:07:01,321 - INFO - Print command sent successfully for files_to_print\a92f5086-a2b3-42c8-8037-7acde0462a55.pdf
+2026-07-07 00:07:03,322 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b0e2e401-03dc-4c0a-8743-0a7cf4be22d2.pdf
+2026-07-07 00:07:03,383 - INFO - Print command sent successfully for files_to_print\b0e2e401-03dc-4c0a-8743-0a7cf4be22d2.pdf
+2026-07-07 00:07:05,384 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b3a57949-7196-46c0-8c68-c8e95dc58fc4.pdf
+2026-07-07 00:07:05,447 - INFO - Print command sent successfully for files_to_print\b3a57949-7196-46c0-8c68-c8e95dc58fc4.pdf
+2026-07-07 00:07:07,448 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\c0011b28-dae8-4c34-b7ef-2d4347ae1169.pdf
+2026-07-07 00:07:08,962 - INFO - Print command sent successfully for files_to_print\c0011b28-dae8-4c34-b7ef-2d4347ae1169.pdf
+2026-07-07 00:07:10,962 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d0ce233c-411d-4e2a-a4b1-fe9e972ad9b5.pdf
+2026-07-07 00:07:11,028 - INFO - Print command sent successfully for files_to_print\d0ce233c-411d-4e2a-a4b1-fe9e972ad9b5.pdf
+2026-07-07 00:07:13,028 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d87384f2-4ced-4aef-bbbf-f9438c209289.pdf
+2026-07-07 00:07:13,173 - INFO - Print command sent successfully for files_to_print\d87384f2-4ced-4aef-bbbf-f9438c209289.pdf
+2026-07-07 00:07:15,174 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\dba60f82-7b3f-43cb-aee5-ab7f1dd17c4b.pdf
+2026-07-07 00:07:15,277 - INFO - Print command sent successfully for files_to_print\dba60f82-7b3f-43cb-aee5-ab7f1dd17c4b.pdf
+2026-07-07 00:07:17,278 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\dc7f56b3-ed32-4483-910e-6d8c573c0a8f.pdf
+2026-07-07 00:07:17,367 - INFO - Print command sent successfully for files_to_print\dc7f56b3-ed32-4483-910e-6d8c573c0a8f.pdf
+2026-07-07 00:07:19,368 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\eef86c52-949d-4d8f-a250-1a619979ca78.pdf
+2026-07-07 00:07:19,429 - INFO - Print command sent successfully for files_to_print\eef86c52-949d-4d8f-a250-1a619979ca78.pdf
+2026-07-19 13:16:12,921 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-07-19 13:16:15,831 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0cee0604-e89b-4540-9983-5f53070b4e07.pdf
+2026-07-19 13:16:16,592 - INFO - Print command sent successfully for files_to_print\0cee0604-e89b-4540-9983-5f53070b4e07.pdf
+2026-07-19 13:16:18,593 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2b4f3009-6f4e-4469-ad8f-12046087fec6.pdf
+2026-07-19 13:16:18,889 - INFO - Print command sent successfully for files_to_print\2b4f3009-6f4e-4469-ad8f-12046087fec6.pdf
+2026-07-19 13:16:20,890 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\446e44f9-21c5-4547-a821-3314827b56b3.pdf
+2026-07-19 13:16:21,069 - INFO - Print command sent successfully for files_to_print\446e44f9-21c5-4547-a821-3314827b56b3.pdf
+2026-07-19 13:16:23,070 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\481d2325-bdbe-4571-ab8d-a7d499fa6d17.pdf
+2026-07-19 13:16:23,175 - INFO - Print command sent successfully for files_to_print\481d2325-bdbe-4571-ab8d-a7d499fa6d17.pdf
+2026-07-19 13:16:25,175 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\645d380b-0757-465b-8338-d037057caa70.pdf
+2026-07-19 13:16:25,253 - INFO - Print command sent successfully for files_to_print\645d380b-0757-465b-8338-d037057caa70.pdf
+2026-07-19 13:16:27,254 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7417d4da-2954-4c75-a29b-34085b8b946c.pdf
+2026-07-19 13:16:27,354 - INFO - Print command sent successfully for files_to_print\7417d4da-2954-4c75-a29b-34085b8b946c.pdf
+2026-07-19 13:16:29,355 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\770464cf-5235-4fc4-a2bc-fb8d3096a65e.pdf
+2026-07-19 13:16:29,426 - INFO - Print command sent successfully for files_to_print\770464cf-5235-4fc4-a2bc-fb8d3096a65e.pdf
+2026-07-19 13:16:31,426 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7c1dd9e9-8343-4440-b67e-a7f36c265583.pdf
+2026-07-19 13:16:31,522 - INFO - Print command sent successfully for files_to_print\7c1dd9e9-8343-4440-b67e-a7f36c265583.pdf
+2026-07-19 13:16:33,523 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\82eba643-34f2-41d4-8aed-e5402f272358.pdf
+2026-07-19 13:16:33,595 - INFO - Print command sent successfully for files_to_print\82eba643-34f2-41d4-8aed-e5402f272358.pdf
+2026-07-19 13:16:35,597 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\87a5ed86-ffe8-4930-980b-d8f7afea0cf4.pdf
+2026-07-19 13:16:35,734 - INFO - Print command sent successfully for files_to_print\87a5ed86-ffe8-4930-980b-d8f7afea0cf4.pdf
+2026-07-19 13:16:37,734 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\95feb9f2-c288-4766-a838-e33147dc5118.pdf
+2026-07-19 13:16:37,815 - INFO - Print command sent successfully for files_to_print\95feb9f2-c288-4766-a838-e33147dc5118.pdf
+2026-07-19 13:16:39,816 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\9a850e15-77f7-4dcc-b79e-1767b67ac431.pdf
+2026-07-19 13:16:39,922 - INFO - Print command sent successfully for files_to_print\9a850e15-77f7-4dcc-b79e-1767b67ac431.pdf
+2026-07-19 13:16:41,923 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b2720e67-28e8-4adb-ac3f-e52871b7ed84.pdf
+2026-07-19 13:16:41,984 - INFO - Print command sent successfully for files_to_print\b2720e67-28e8-4adb-ac3f-e52871b7ed84.pdf
+2026-07-19 13:16:43,985 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\c74a2523-8d3f-4063-b2da-d6b22296f26d.pdf
+2026-07-19 13:16:44,046 - INFO - Print command sent successfully for files_to_print\c74a2523-8d3f-4063-b2da-d6b22296f26d.pdf
+2026-07-19 13:16:46,047 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d7f24d54-129a-48e7-9a63-63fed58b36a0.pdf
+2026-07-19 13:16:46,116 - INFO - Print command sent successfully for files_to_print\d7f24d54-129a-48e7-9a63-63fed58b36a0.pdf
+2026-07-19 13:16:48,117 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\dde975dc-9223-4d7c-bf13-276cebdbf360.pdf
+2026-07-19 13:16:48,195 - INFO - Print command sent successfully for files_to_print\dde975dc-9223-4d7c-bf13-276cebdbf360.pdf
+2026-07-19 13:16:50,195 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\e273d2c1-063a-4214-8bbd-dfb80f9ebbf2.pdf
+2026-07-19 13:16:50,266 - INFO - Print command sent successfully for files_to_print\e273d2c1-063a-4214-8bbd-dfb80f9ebbf2.pdf
+2026-07-19 13:16:52,266 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\e76f56ab-f361-46ef-a2bd-28f012b0e904.pdf
+2026-07-19 13:16:52,325 - INFO - Print command sent successfully for files_to_print\e76f56ab-f361-46ef-a2bd-28f012b0e904.pdf
+2026-07-19 13:16:54,325 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f29c479f-f71d-4ed4-9232-6ae3ece2b88f.pdf
+2026-07-19 13:16:54,412 - INFO - Print command sent successfully for files_to_print\f29c479f-f71d-4ed4-9232-6ae3ece2b88f.pdf
+2026-07-19 13:16:56,413 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f89660d4-1155-442a-a2c2-6476a6850588.pdf
+2026-07-19 13:16:56,524 - INFO - Print command sent successfully for files_to_print\f89660d4-1155-442a-a2c2-6476a6850588.pdf
+2026-07-19 13:16:58,525 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ffcad6f1-1a77-45e1-8848-34db58a40a17.pdf
+2026-07-19 13:16:59,063 - INFO - Print command sent successfully for files_to_print\ffcad6f1-1a77-45e1-8848-34db58a40a17.pdf
+2026-07-19 13:46:18,950 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-07-19 13:46:30,375 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0cee0604-e89b-4540-9983-5f53070b4e07.pdf
+2026-07-19 13:46:35,914 - INFO - Print command sent successfully for files_to_print\0cee0604-e89b-4540-9983-5f53070b4e07.pdf
+2026-07-19 13:46:37,915 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2b4f3009-6f4e-4469-ad8f-12046087fec6.pdf
+2026-07-19 13:46:38,612 - INFO - Print command sent successfully for files_to_print\2b4f3009-6f4e-4469-ad8f-12046087fec6.pdf
+2026-07-19 13:46:40,613 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\446e44f9-21c5-4547-a821-3314827b56b3.pdf
+2026-07-19 13:46:41,438 - INFO - Print command sent successfully for files_to_print\446e44f9-21c5-4547-a821-3314827b56b3.pdf
+2026-07-19 13:46:43,438 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\481d2325-bdbe-4571-ab8d-a7d499fa6d17.pdf
+2026-07-19 13:46:43,501 - INFO - Print command sent successfully for files_to_print\481d2325-bdbe-4571-ab8d-a7d499fa6d17.pdf
+2026-07-19 13:46:45,501 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\645d380b-0757-465b-8338-d037057caa70.pdf
+2026-07-19 13:46:45,581 - INFO - Print command sent successfully for files_to_print\645d380b-0757-465b-8338-d037057caa70.pdf
+2026-07-19 13:46:47,582 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7417d4da-2954-4c75-a29b-34085b8b946c.pdf
+2026-07-19 13:46:47,648 - INFO - Print command sent successfully for files_to_print\7417d4da-2954-4c75-a29b-34085b8b946c.pdf
+2026-07-19 13:46:49,649 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\770464cf-5235-4fc4-a2bc-fb8d3096a65e.pdf
+2026-07-19 13:46:49,806 - INFO - Print command sent successfully for files_to_print\770464cf-5235-4fc4-a2bc-fb8d3096a65e.pdf
+2026-07-19 13:46:51,807 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7c1dd9e9-8343-4440-b67e-a7f36c265583.pdf
+2026-07-19 13:46:51,981 - INFO - Print command sent successfully for files_to_print\7c1dd9e9-8343-4440-b67e-a7f36c265583.pdf
+2026-07-19 13:46:53,982 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\82eba643-34f2-41d4-8aed-e5402f272358.pdf
+2026-07-19 13:46:54,113 - INFO - Print command sent successfully for files_to_print\82eba643-34f2-41d4-8aed-e5402f272358.pdf
+2026-07-19 13:46:56,114 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\87a5ed86-ffe8-4930-980b-d8f7afea0cf4.pdf
+2026-07-19 13:46:56,184 - INFO - Print command sent successfully for files_to_print\87a5ed86-ffe8-4930-980b-d8f7afea0cf4.pdf
+2026-07-19 13:49:43,144 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-07-19 13:49:45,789 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0cee0604-e89b-4540-9983-5f53070b4e07.pdf
+2026-07-19 13:49:46,297 - INFO - Print command sent successfully for files_to_print\0cee0604-e89b-4540-9983-5f53070b4e07.pdf
+2026-07-19 13:49:48,298 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2b4f3009-6f4e-4469-ad8f-12046087fec6.pdf
+2026-07-19 13:49:48,382 - INFO - Print command sent successfully for files_to_print\2b4f3009-6f4e-4469-ad8f-12046087fec6.pdf
+2026-07-19 13:49:50,383 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\446e44f9-21c5-4547-a821-3314827b56b3.pdf
+2026-07-19 13:49:50,473 - INFO - Print command sent successfully for files_to_print\446e44f9-21c5-4547-a821-3314827b56b3.pdf
+2026-07-19 13:49:52,475 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\481d2325-bdbe-4571-ab8d-a7d499fa6d17.pdf
+2026-07-19 13:49:52,600 - INFO - Print command sent successfully for files_to_print\481d2325-bdbe-4571-ab8d-a7d499fa6d17.pdf
+2026-07-19 13:49:54,600 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\645d380b-0757-465b-8338-d037057caa70.pdf
+2026-07-19 13:49:54,676 - INFO - Print command sent successfully for files_to_print\645d380b-0757-465b-8338-d037057caa70.pdf
+2026-07-19 13:49:56,677 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7417d4da-2954-4c75-a29b-34085b8b946c.pdf
+2026-07-19 13:49:56,750 - INFO - Print command sent successfully for files_to_print\7417d4da-2954-4c75-a29b-34085b8b946c.pdf
+2026-07-19 13:49:58,750 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\770464cf-5235-4fc4-a2bc-fb8d3096a65e.pdf
+2026-07-19 13:49:58,829 - INFO - Print command sent successfully for files_to_print\770464cf-5235-4fc4-a2bc-fb8d3096a65e.pdf
+2026-07-19 13:50:00,830 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7c1dd9e9-8343-4440-b67e-a7f36c265583.pdf
+2026-07-19 13:50:00,927 - INFO - Print command sent successfully for files_to_print\7c1dd9e9-8343-4440-b67e-a7f36c265583.pdf
+2026-07-19 13:50:02,928 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\82eba643-34f2-41d4-8aed-e5402f272358.pdf
+2026-07-19 13:50:02,998 - INFO - Print command sent successfully for files_to_print\82eba643-34f2-41d4-8aed-e5402f272358.pdf
+2026-07-19 13:50:04,999 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\87a5ed86-ffe8-4930-980b-d8f7afea0cf4.pdf
+2026-07-19 13:50:05,065 - INFO - Print command sent successfully for files_to_print\87a5ed86-ffe8-4930-980b-d8f7afea0cf4.pdf
+2026-07-19 13:50:07,066 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\95feb9f2-c288-4766-a838-e33147dc5118.pdf
+2026-07-19 13:50:07,163 - INFO - Print command sent successfully for files_to_print\95feb9f2-c288-4766-a838-e33147dc5118.pdf
+2026-07-19 13:50:09,163 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\9a850e15-77f7-4dcc-b79e-1767b67ac431.pdf
+2026-07-19 13:50:09,627 - INFO - Print command sent successfully for files_to_print\9a850e15-77f7-4dcc-b79e-1767b67ac431.pdf
+2026-07-19 13:50:11,628 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b2720e67-28e8-4adb-ac3f-e52871b7ed84.pdf
+2026-07-19 13:50:11,697 - INFO - Print command sent successfully for files_to_print\b2720e67-28e8-4adb-ac3f-e52871b7ed84.pdf
+2026-07-19 13:50:13,697 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\c74a2523-8d3f-4063-b2da-d6b22296f26d.pdf
+2026-07-19 13:50:13,774 - INFO - Print command sent successfully for files_to_print\c74a2523-8d3f-4063-b2da-d6b22296f26d.pdf
+2026-07-19 13:50:15,775 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d7f24d54-129a-48e7-9a63-63fed58b36a0.pdf
+2026-07-19 13:50:15,838 - INFO - Print command sent successfully for files_to_print\d7f24d54-129a-48e7-9a63-63fed58b36a0.pdf
+2026-07-19 13:50:17,839 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\dde975dc-9223-4d7c-bf13-276cebdbf360.pdf
+2026-07-19 13:50:17,950 - INFO - Print command sent successfully for files_to_print\dde975dc-9223-4d7c-bf13-276cebdbf360.pdf
+2026-07-19 13:50:19,951 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\e273d2c1-063a-4214-8bbd-dfb80f9ebbf2.pdf
+2026-07-19 13:50:20,050 - INFO - Print command sent successfully for files_to_print\e273d2c1-063a-4214-8bbd-dfb80f9ebbf2.pdf
+2026-07-19 13:50:22,051 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\e76f56ab-f361-46ef-a2bd-28f012b0e904.pdf
+2026-07-19 13:50:22,124 - INFO - Print command sent successfully for files_to_print\e76f56ab-f361-46ef-a2bd-28f012b0e904.pdf
+2026-07-19 13:50:24,126 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f29c479f-f71d-4ed4-9232-6ae3ece2b88f.pdf
+2026-07-19 13:50:24,209 - INFO - Print command sent successfully for files_to_print\f29c479f-f71d-4ed4-9232-6ae3ece2b88f.pdf
+2026-07-19 13:50:26,209 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f89660d4-1155-442a-a2c2-6476a6850588.pdf
+2026-07-19 13:50:26,322 - INFO - Print command sent successfully for files_to_print\f89660d4-1155-442a-a2c2-6476a6850588.pdf
+2026-07-19 13:50:28,322 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ffcad6f1-1a77-45e1-8848-34db58a40a17.pdf
+2026-07-19 13:50:28,406 - INFO - Print command sent successfully for files_to_print\ffcad6f1-1a77-45e1-8848-34db58a40a17.pdf
+2026-08-01 17:47:51,944 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-08-01 17:47:56,415 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0ce01557-e471-486c-9e95-293773200fa1.pdf
+2026-08-01 17:47:56,987 - INFO - Print command sent successfully for files_to_print\0ce01557-e471-486c-9e95-293773200fa1.pdf
+2026-08-01 17:47:58,987 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\5927d8df-7a91-4b56-95d1-eef5aef20c5c.pdf
+2026-08-01 17:47:59,053 - INFO - Print command sent successfully for files_to_print\5927d8df-7a91-4b56-95d1-eef5aef20c5c.pdf
+2026-08-01 17:48:01,053 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7dcebe51-a7e7-4877-b09c-18d2572c317e.pdf
+2026-08-01 17:48:01,124 - INFO - Print command sent successfully for files_to_print\7dcebe51-a7e7-4877-b09c-18d2572c317e.pdf
+2026-08-01 17:48:03,124 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\aec2d835-a9e3-4bce-aed7-13b9711210f1.pdf
+2026-08-01 17:48:03,325 - INFO - Print command sent successfully for files_to_print\aec2d835-a9e3-4bce-aed7-13b9711210f1.pdf
+2026-08-01 17:48:05,326 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d197e94f-0d50-4ff5-9b93-87e8532ba315.pdf
+2026-08-01 17:48:05,415 - INFO - Print command sent successfully for files_to_print\d197e94f-0d50-4ff5-9b93-87e8532ba315.pdf
+2026-08-01 17:48:07,416 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\dfc742ee-8737-4b83-94a9-69888bbc86d4.pdf
+2026-08-01 17:48:07,516 - INFO - Print command sent successfully for files_to_print\dfc742ee-8737-4b83-94a9-69888bbc86d4.pdf
+2026-08-01 17:48:09,516 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\e3f7cc71-0051-425d-9609-2998704b8836.pdf
+2026-08-01 17:48:09,604 - INFO - Print command sent successfully for files_to_print\e3f7cc71-0051-425d-9609-2998704b8836.pdf
+2026-08-16 14:31:26,720 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-08-16 14:31:28,434 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0bcccf74-a7bf-4481-b0b1-68452d0c5675.pdf
+2026-08-16 14:31:29,724 - INFO - Print command sent successfully for files_to_print\0bcccf74-a7bf-4481-b0b1-68452d0c5675.pdf
+2026-08-16 14:31:31,725 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0cbf8ffd-971d-4c8e-a468-0a528fd6eccb.pdf
+2026-08-16 14:31:31,822 - INFO - Print command sent successfully for files_to_print\0cbf8ffd-971d-4c8e-a468-0a528fd6eccb.pdf
+2026-08-16 14:31:33,822 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0e837c50-c38e-4ad0-a0e1-124e6466559d.pdf
+2026-08-16 14:31:33,885 - INFO - Print command sent successfully for files_to_print\0e837c50-c38e-4ad0-a0e1-124e6466559d.pdf
+2026-08-16 14:31:35,886 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\202d5f93-a3bb-4f86-96a7-4a43a753177a.pdf
+2026-08-16 14:31:36,018 - INFO - Print command sent successfully for files_to_print\202d5f93-a3bb-4f86-96a7-4a43a753177a.pdf
+2026-08-16 14:31:38,018 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\232b322f-3183-4870-bb94-077dc5ff896c.pdf
+2026-08-16 14:31:38,437 - INFO - Print command sent successfully for files_to_print\232b322f-3183-4870-bb94-077dc5ff896c.pdf
+2026-08-16 14:31:40,438 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\239a9eb2-2395-47b5-9670-866f5348d999.pdf
+2026-08-16 14:31:40,579 - INFO - Print command sent successfully for files_to_print\239a9eb2-2395-47b5-9670-866f5348d999.pdf
+2026-08-16 14:31:42,688 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\23bc6546-a149-412e-8bc4-d11f68a04983.pdf
+2026-08-16 14:31:42,752 - INFO - Print command sent successfully for files_to_print\23bc6546-a149-412e-8bc4-d11f68a04983.pdf
+2026-08-16 14:31:44,753 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\45c5aca6-d4e8-43e5-8d2a-00b779aaf925.pdf
+2026-08-16 14:31:44,825 - INFO - Print command sent successfully for files_to_print\45c5aca6-d4e8-43e5-8d2a-00b779aaf925.pdf
+2026-08-16 14:31:46,826 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\49d18c70-810d-441b-b4f6-8e7e94311ca9.pdf
+2026-08-16 14:31:47,121 - INFO - Print command sent successfully for files_to_print\49d18c70-810d-441b-b4f6-8e7e94311ca9.pdf
+2026-08-16 14:31:49,122 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\55ced408-fd7b-42ad-aba1-462bacd6b060.pdf
+2026-08-16 14:31:49,195 - INFO - Print command sent successfully for files_to_print\55ced408-fd7b-42ad-aba1-462bacd6b060.pdf
+2026-08-16 14:31:51,195 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\64c085d5-bce8-4d2f-b3cd-9fc837da4bfa.pdf
+2026-08-16 14:31:51,309 - INFO - Print command sent successfully for files_to_print\64c085d5-bce8-4d2f-b3cd-9fc837da4bfa.pdf
+2026-08-16 14:31:53,310 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7105b736-1efc-476f-a711-aded331dc24b.pdf
+2026-08-16 14:31:53,370 - INFO - Print command sent successfully for files_to_print\7105b736-1efc-476f-a711-aded331dc24b.pdf
+2026-08-16 14:31:55,370 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\74934d14-ad2a-4894-88e9-d9344f9dff0d.pdf
+2026-08-16 14:31:55,493 - INFO - Print command sent successfully for files_to_print\74934d14-ad2a-4894-88e9-d9344f9dff0d.pdf
+2026-08-16 14:31:57,493 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\81d50e1b-c69f-4231-9a69-23657c8f5045.pdf
+2026-08-16 14:31:57,642 - INFO - Print command sent successfully for files_to_print\81d50e1b-c69f-4231-9a69-23657c8f5045.pdf
+2026-08-16 14:31:59,643 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\8f363650-bc49-4102-840a-0bb4a97e8471.pdf
+2026-08-16 14:31:59,713 - INFO - Print command sent successfully for files_to_print\8f363650-bc49-4102-840a-0bb4a97e8471.pdf
+2026-08-16 14:32:01,713 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\a43e77e9-5456-4cac-b15d-7dd983c5884f.pdf
+2026-08-16 14:32:01,784 - INFO - Print command sent successfully for files_to_print\a43e77e9-5456-4cac-b15d-7dd983c5884f.pdf
+2026-08-16 14:32:03,785 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\a597178d-2451-471b-8266-0de9be1944b7.pdf
+2026-08-16 14:32:03,885 - INFO - Print command sent successfully for files_to_print\a597178d-2451-471b-8266-0de9be1944b7.pdf
+2026-08-16 14:32:05,886 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\a74d54d5-e9fa-4517-be51-0b1e3764202f.pdf
+2026-08-16 14:32:05,953 - INFO - Print command sent successfully for files_to_print\a74d54d5-e9fa-4517-be51-0b1e3764202f.pdf
+2026-08-16 14:32:07,954 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\be68e8a4-9a6c-4870-ab3f-666877520514.pdf
+2026-08-16 14:32:08,023 - INFO - Print command sent successfully for files_to_print\be68e8a4-9a6c-4870-ab3f-666877520514.pdf
+2026-08-16 14:32:10,024 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\c1f7dc6a-e686-434b-98e8-ae8b2d66aa52.pdf
+2026-08-16 14:32:10,096 - INFO - Print command sent successfully for files_to_print\c1f7dc6a-e686-434b-98e8-ae8b2d66aa52.pdf
+2026-08-16 14:32:12,098 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\c50232d6-5784-4f43-b3fc-d07a9afcc1f2.pdf
+2026-08-16 14:32:12,269 - INFO - Print command sent successfully for files_to_print\c50232d6-5784-4f43-b3fc-d07a9afcc1f2.pdf
+2026-08-16 14:32:14,270 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ce133d4b-b6f5-46cc-81d0-67f1aa8be903.pdf
+2026-08-16 14:32:14,322 - INFO - Print command sent successfully for files_to_print\ce133d4b-b6f5-46cc-81d0-67f1aa8be903.pdf
+2026-08-16 14:32:16,346 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ce334916-c53f-4cf4-8e25-69442e729e57.pdf
+2026-08-16 14:32:16,415 - INFO - Print command sent successfully for files_to_print\ce334916-c53f-4cf4-8e25-69442e729e57.pdf
+2026-08-16 14:32:18,415 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\da1ae03e-a183-4549-803b-2216b9a6752c.pdf
+2026-08-16 14:32:18,484 - INFO - Print command sent successfully for files_to_print\da1ae03e-a183-4549-803b-2216b9a6752c.pdf
+2026-08-16 14:32:20,485 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\db7eb92c-74d6-4aa7-b628-c91cfeda0bce.pdf
+2026-08-16 14:32:20,555 - INFO - Print command sent successfully for files_to_print\db7eb92c-74d6-4aa7-b628-c91cfeda0bce.pdf
+2026-08-16 14:32:22,555 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\dc81adf9-41c3-448a-a92d-2f2161589324.pdf
+2026-08-16 14:32:22,634 - INFO - Print command sent successfully for files_to_print\dc81adf9-41c3-448a-a92d-2f2161589324.pdf
+2026-08-16 14:32:24,635 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\e38f052a-95b0-4292-a111-c393f2daa588.pdf
+2026-08-16 14:32:24,858 - INFO - Print command sent successfully for files_to_print\e38f052a-95b0-4292-a111-c393f2daa588.pdf
+2026-08-16 14:32:26,858 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f696ef9f-e032-4599-9d0a-ebb4b67c19f8.pdf
+2026-08-16 14:32:27,028 - INFO - Print command sent successfully for files_to_print\f696ef9f-e032-4599-9d0a-ebb4b67c19f8.pdf
+2026-08-16 14:32:29,029 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\fa49f3c4-d703-47c0-b204-2f25a4211f9f.pdf
+2026-08-16 14:32:29,119 - INFO - Print command sent successfully for files_to_print\fa49f3c4-d703-47c0-b204-2f25a4211f9f.pdf
+2026-09-06 15:20:59,406 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-09-06 15:21:01,014 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\125478a8-9b77-4f39-989e-8b2f52eb6009.pdf
+2026-09-06 15:21:02,696 - INFO - Print command sent successfully for files_to_print\125478a8-9b77-4f39-989e-8b2f52eb6009.pdf
+2026-09-06 15:21:04,697 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\51011742-214a-4a54-95b0-ec0a08853f33.pdf
+2026-09-06 15:21:04,904 - INFO - Print command sent successfully for files_to_print\51011742-214a-4a54-95b0-ec0a08853f33.pdf
+2026-09-06 15:21:06,904 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\52b33375-88c5-4fb4-888a-99b4f1e452d3.pdf
+2026-09-06 15:21:06,967 - INFO - Print command sent successfully for files_to_print\52b33375-88c5-4fb4-888a-99b4f1e452d3.pdf
+2026-09-06 15:21:08,967 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\5a6a83b9-1e24-4543-99f9-27a7bfa8c0f8.pdf
+2026-09-06 15:21:09,034 - INFO - Print command sent successfully for files_to_print\5a6a83b9-1e24-4543-99f9-27a7bfa8c0f8.pdf
+2026-09-06 15:21:11,035 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\5b15d6e2-4515-4211-843b-187dc1933f24.pdf
+2026-09-06 15:21:11,111 - INFO - Print command sent successfully for files_to_print\5b15d6e2-4515-4211-843b-187dc1933f24.pdf
+2026-09-06 15:21:13,112 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\6459adba-23f2-49b6-9d5d-7fb5dcff0a1e.pdf
+2026-09-06 15:21:13,176 - INFO - Print command sent successfully for files_to_print\6459adba-23f2-49b6-9d5d-7fb5dcff0a1e.pdf
+2026-09-06 15:21:15,177 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\6a545a5c-7b72-4ac2-97d4-e4205b1a0540.pdf
+2026-09-06 15:21:15,247 - INFO - Print command sent successfully for files_to_print\6a545a5c-7b72-4ac2-97d4-e4205b1a0540.pdf
+2026-09-06 15:21:17,248 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7513259f-3cb9-47f9-93a3-fd46551b49fd.pdf
+2026-09-06 15:21:17,307 - INFO - Print command sent successfully for files_to_print\7513259f-3cb9-47f9-93a3-fd46551b49fd.pdf
+2026-09-06 15:21:19,308 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\75c83e12-e84f-4e91-9076-5a858ced4cf8.pdf
+2026-09-06 15:21:19,377 - INFO - Print command sent successfully for files_to_print\75c83e12-e84f-4e91-9076-5a858ced4cf8.pdf
+2026-09-06 15:21:21,377 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\8eb74692-d63f-46df-afd3-d0d30de73c9a.pdf
+2026-09-06 15:21:21,727 - INFO - Print command sent successfully for files_to_print\8eb74692-d63f-46df-afd3-d0d30de73c9a.pdf
+2026-09-06 15:21:23,727 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\9fe465fe-cdf8-4449-89b4-78de560ad6d1.pdf
+2026-09-06 15:21:23,830 - INFO - Print command sent successfully for files_to_print\9fe465fe-cdf8-4449-89b4-78de560ad6d1.pdf
+2026-09-06 15:21:25,830 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\a5d95b33-34b6-4419-9c99-7884c2e65a81.pdf
+2026-09-06 15:21:25,910 - INFO - Print command sent successfully for files_to_print\a5d95b33-34b6-4419-9c99-7884c2e65a81.pdf
+2026-09-06 15:21:27,910 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b60063dd-9905-439e-aa83-1af52153b663.pdf
+2026-09-06 15:21:27,965 - INFO - Print command sent successfully for files_to_print\b60063dd-9905-439e-aa83-1af52153b663.pdf
+2026-09-06 15:21:29,965 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\e5f71b98-58aa-4c16-af98-f2a6a44a4b79.pdf
+2026-09-06 15:21:30,064 - INFO - Print command sent successfully for files_to_print\e5f71b98-58aa-4c16-af98-f2a6a44a4b79.pdf
+2026-09-06 15:21:32,065 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\e9c29a2c-cb8a-4c35-89c0-d2710788d9a6.pdf
+2026-09-06 15:21:32,163 - INFO - Print command sent successfully for files_to_print\e9c29a2c-cb8a-4c35-89c0-d2710788d9a6.pdf
+2026-09-06 15:21:34,164 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f2d4bdcf-9158-43a8-9f78-db6df5c7cc71.pdf
+2026-09-06 15:21:34,232 - INFO - Print command sent successfully for files_to_print\f2d4bdcf-9158-43a8-9f78-db6df5c7cc71.pdf
+2026-09-13 14:57:02,764 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-09-13 14:57:06,495 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\09fc758c-906e-4857-ad3d-8ef8c9154f87.pdf
+2026-09-13 14:57:07,412 - INFO - Print command sent successfully for files_to_print\09fc758c-906e-4857-ad3d-8ef8c9154f87.pdf
+2026-09-13 14:57:09,412 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0e77b8ef-e49f-4a5c-8baf-46849b75a660.pdf
+2026-09-13 14:57:09,470 - INFO - Print command sent successfully for files_to_print\0e77b8ef-e49f-4a5c-8baf-46849b75a660.pdf
+2026-09-13 14:57:11,471 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1abcca1d-70a8-423c-9264-48170fe61bc1.pdf
+2026-09-13 14:57:11,558 - INFO - Print command sent successfully for files_to_print\1abcca1d-70a8-423c-9264-48170fe61bc1.pdf
+2026-09-13 14:57:13,559 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4f5b6b3a-aa20-4511-9d58-33cf75f077ea.pdf
+2026-09-13 14:57:13,625 - INFO - Print command sent successfully for files_to_print\4f5b6b3a-aa20-4511-9d58-33cf75f077ea.pdf
+2026-09-13 14:57:15,625 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\567639d5-544b-4ef8-b7ea-c4d355e35009.pdf
+2026-09-13 14:57:15,693 - INFO - Print command sent successfully for files_to_print\567639d5-544b-4ef8-b7ea-c4d355e35009.pdf
+2026-09-13 14:57:17,693 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\71bc9541-0f59-4184-93c1-b321b795121f.pdf
+2026-09-13 14:57:17,766 - INFO - Print command sent successfully for files_to_print\71bc9541-0f59-4184-93c1-b321b795121f.pdf
+2026-09-13 14:57:19,767 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7eafe71f-4eed-4f18-89cf-f39e9dc00cd2.pdf
+2026-09-13 14:57:19,831 - INFO - Print command sent successfully for files_to_print\7eafe71f-4eed-4f18-89cf-f39e9dc00cd2.pdf
+2026-09-13 14:57:21,831 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\8df46b7c-c5f1-450f-8b35-b72e865d5522.pdf
+2026-09-13 14:57:21,894 - INFO - Print command sent successfully for files_to_print\8df46b7c-c5f1-450f-8b35-b72e865d5522.pdf
+2026-09-13 14:57:23,895 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\a50f4b91-2004-4c54-b62c-d79b441c03c3.pdf
+2026-09-13 14:57:23,959 - INFO - Print command sent successfully for files_to_print\a50f4b91-2004-4c54-b62c-d79b441c03c3.pdf
+2026-09-13 14:57:25,960 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ade04989-6f32-4479-ab0a-506722297763.pdf
+2026-09-13 14:57:26,062 - INFO - Print command sent successfully for files_to_print\ade04989-6f32-4479-ab0a-506722297763.pdf
+2026-09-13 14:57:28,063 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\bd34d9d2-b9a3-4f17-85c0-af61acad91f7.pdf
+2026-09-13 14:57:28,123 - INFO - Print command sent successfully for files_to_print\bd34d9d2-b9a3-4f17-85c0-af61acad91f7.pdf
+2026-09-13 14:57:30,124 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\c47a0ce2-1243-4cf9-8e58-7dfc21ad4512.pdf
+2026-09-13 14:57:30,188 - INFO - Print command sent successfully for files_to_print\c47a0ce2-1243-4cf9-8e58-7dfc21ad4512.pdf
+2026-09-13 14:57:32,189 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d74b7b36-a8ce-40a8-b6e0-2e935b62462b.pdf
+2026-09-13 14:57:32,256 - INFO - Print command sent successfully for files_to_print\d74b7b36-a8ce-40a8-b6e0-2e935b62462b.pdf
+2026-09-27 15:22:07,593 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-09-27 15:22:09,877 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1c6e0d5d-f2ee-4282-93f3-bf693a3bda39.pdf
+2026-09-27 15:22:11,658 - INFO - Print command sent successfully for files_to_print\1c6e0d5d-f2ee-4282-93f3-bf693a3bda39.pdf
+2026-09-27 15:22:13,658 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\35b98493-a128-40b5-8918-39dfe4179263.pdf
+2026-09-27 15:22:18,285 - INFO - Print command sent successfully for files_to_print\35b98493-a128-40b5-8918-39dfe4179263.pdf
+2026-09-27 15:22:20,286 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\3dd6b688-d483-4a39-b503-419b3de56533.pdf
+2026-09-27 15:22:20,366 - INFO - Print command sent successfully for files_to_print\3dd6b688-d483-4a39-b503-419b3de56533.pdf
+2026-09-27 15:22:22,366 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4d619d87-7b79-4c6d-b849-2d1e0722dc0e.pdf
+2026-09-27 15:22:22,554 - INFO - Print command sent successfully for files_to_print\4d619d87-7b79-4c6d-b849-2d1e0722dc0e.pdf
+2026-09-27 15:22:24,554 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\66dad45e-ea6f-4216-87a7-d18e0750a745.pdf
+2026-09-27 15:22:24,681 - INFO - Print command sent successfully for files_to_print\66dad45e-ea6f-4216-87a7-d18e0750a745.pdf
+2026-09-27 15:22:26,682 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\72917c2b-a250-4fa0-85e6-9d9c968af299.pdf
+2026-09-27 15:22:26,768 - INFO - Print command sent successfully for files_to_print\72917c2b-a250-4fa0-85e6-9d9c968af299.pdf
+2026-09-27 15:22:28,769 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7dc2edbe-078a-4f42-ae74-e8ec8d51b376.pdf
+2026-09-27 15:22:28,911 - INFO - Print command sent successfully for files_to_print\7dc2edbe-078a-4f42-ae74-e8ec8d51b376.pdf
+2026-09-27 15:22:30,911 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\90ffc161-2e53-44ca-b785-ab68ab24d855.pdf
+2026-09-27 15:22:30,977 - INFO - Print command sent successfully for files_to_print\90ffc161-2e53-44ca-b785-ab68ab24d855.pdf
+2026-09-27 15:22:32,978 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ada162f7-0f17-4d5f-a81f-0c5b67bfb722.pdf
+2026-09-27 15:22:33,122 - INFO - Print command sent successfully for files_to_print\ada162f7-0f17-4d5f-a81f-0c5b67bfb722.pdf
+2026-09-27 15:22:35,123 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d03df237-1f9c-45e8-8bab-00185a19baf6.pdf
+2026-09-27 15:22:36,098 - INFO - Print command sent successfully for files_to_print\d03df237-1f9c-45e8-8bab-00185a19baf6.pdf
+2026-09-27 15:22:38,099 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d8fd8d4c-a74f-4c0f-a532-f642082d0212.pdf
+2026-09-27 15:22:39,491 - INFO - Print command sent successfully for files_to_print\d8fd8d4c-a74f-4c0f-a532-f642082d0212.pdf
+2026-09-27 15:22:41,492 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\effffb65-835c-42c0-8a65-c87660b437a5.pdf
+2026-09-27 15:22:42,997 - INFO - Print command sent successfully for files_to_print\effffb65-835c-42c0-8a65-c87660b437a5.pdf
+2026-10-14 00:16:15,807 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-10-14 00:16:17,343 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\01514ad2-8d4a-4e3f-87ea-a95ece6a7bf8.pdf
+2026-10-14 00:16:18,254 - INFO - Print command sent successfully for files_to_print\01514ad2-8d4a-4e3f-87ea-a95ece6a7bf8.pdf
+2026-10-14 00:16:20,255 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\06bd3ccb-462a-41d4-a760-020c642fa7b8.pdf
+2026-10-14 00:16:20,322 - INFO - Print command sent successfully for files_to_print\06bd3ccb-462a-41d4-a760-020c642fa7b8.pdf
+2026-10-14 00:16:22,323 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0b91358a-6141-49ec-beab-f61a1b3ce4c2.pdf
+2026-10-14 00:16:22,401 - INFO - Print command sent successfully for files_to_print\0b91358a-6141-49ec-beab-f61a1b3ce4c2.pdf
+2026-10-14 00:16:24,403 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\13acf636-b82b-4ea4-905e-e80c463aa1f8.pdf
+2026-10-14 00:16:24,489 - INFO - Print command sent successfully for files_to_print\13acf636-b82b-4ea4-905e-e80c463aa1f8.pdf
+2026-10-14 00:16:26,490 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1bef4896-887b-4db8-b1de-f610341a5857.pdf
+2026-10-14 00:16:26,553 - INFO - Print command sent successfully for files_to_print\1bef4896-887b-4db8-b1de-f610341a5857.pdf
+2026-10-14 00:16:28,554 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\20cf6656-8ebc-4640-a694-6a0af8e910e8.pdf
+2026-10-14 00:16:28,656 - INFO - Print command sent successfully for files_to_print\20cf6656-8ebc-4640-a694-6a0af8e910e8.pdf
+2026-10-14 00:16:30,656 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2995f58e-ffa0-438a-bf7c-b58924d91170.pdf
+2026-10-14 00:16:30,726 - INFO - Print command sent successfully for files_to_print\2995f58e-ffa0-438a-bf7c-b58924d91170.pdf
+2026-10-14 00:16:32,727 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2e38ce6c-f37d-4be1-99ee-110625afd93e.pdf
+2026-10-14 00:16:32,810 - INFO - Print command sent successfully for files_to_print\2e38ce6c-f37d-4be1-99ee-110625afd93e.pdf
+2026-10-14 00:16:34,811 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\38860f45-a568-47de-a748-3930fa1953b7.pdf
+2026-10-14 00:16:34,912 - INFO - Print command sent successfully for files_to_print\38860f45-a568-47de-a748-3930fa1953b7.pdf
+2026-10-14 00:16:36,913 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\39826ea4-5fb2-4e81-bb23-e1b115bedfc0.pdf
+2026-10-14 00:16:37,035 - INFO - Print command sent successfully for files_to_print\39826ea4-5fb2-4e81-bb23-e1b115bedfc0.pdf
+2026-10-14 00:16:39,036 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\3ad59ccd-ced7-4109-9b29-5f5ee1115349.pdf
+2026-10-14 00:16:39,127 - INFO - Print command sent successfully for files_to_print\3ad59ccd-ced7-4109-9b29-5f5ee1115349.pdf
+2026-10-14 00:16:41,127 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4f26b061-5a3a-48bf-9c59-316058b52901.pdf
+2026-10-14 00:16:41,200 - INFO - Print command sent successfully for files_to_print\4f26b061-5a3a-48bf-9c59-316058b52901.pdf
+2026-10-14 00:16:43,200 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\612110f5-1e58-48ad-bdfb-ed0ae6e425e3.pdf
+2026-10-14 00:16:43,422 - INFO - Print command sent successfully for files_to_print\612110f5-1e58-48ad-bdfb-ed0ae6e425e3.pdf
+2026-10-14 00:16:45,422 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\66292cdb-b57d-4cd2-982d-732fe57fddd6.pdf
+2026-10-14 00:16:45,492 - INFO - Print command sent successfully for files_to_print\66292cdb-b57d-4cd2-982d-732fe57fddd6.pdf
+2026-10-14 00:16:48,071 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\67ff1a39-fc3d-427a-893a-33669dadf22b.pdf
+2026-10-14 00:16:48,228 - INFO - Print command sent successfully for files_to_print\67ff1a39-fc3d-427a-893a-33669dadf22b.pdf
+2026-10-14 00:16:50,229 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\6eb0c0d6-79f4-4395-90a4-5fc40200ed8c.pdf
+2026-10-14 00:16:50,324 - INFO - Print command sent successfully for files_to_print\6eb0c0d6-79f4-4395-90a4-5fc40200ed8c.pdf
+2026-10-14 00:16:52,326 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\76cd6586-2388-4f7c-b920-634a7c9d132f.pdf
+2026-10-14 00:16:52,399 - INFO - Print command sent successfully for files_to_print\76cd6586-2388-4f7c-b920-634a7c9d132f.pdf
+2026-10-14 00:16:54,399 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\78dd3a24-55c9-4019-95b5-c9af84fea5bd.pdf
+2026-10-14 00:16:54,473 - INFO - Print command sent successfully for files_to_print\78dd3a24-55c9-4019-95b5-c9af84fea5bd.pdf
+2026-10-14 00:16:56,473 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\975216cb-cf29-489e-b358-d3c771fc70f9.pdf
+2026-10-14 00:16:56,552 - INFO - Print command sent successfully for files_to_print\975216cb-cf29-489e-b358-d3c771fc70f9.pdf
+2026-10-14 00:16:58,552 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ac4b5f91-3a99-47f0-a76e-2b752003ca81.pdf
+2026-10-14 00:16:58,624 - INFO - Print command sent successfully for files_to_print\ac4b5f91-3a99-47f0-a76e-2b752003ca81.pdf
+2026-10-14 00:17:00,626 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b033332f-48cf-441f-af8e-d0ec4026d66d.pdf
+2026-10-14 00:17:00,743 - INFO - Print command sent successfully for files_to_print\b033332f-48cf-441f-af8e-d0ec4026d66d.pdf
+2026-10-14 00:17:02,743 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\c1e38343-fe57-404b-beff-a75e9ee71abb.pdf
+2026-10-14 00:17:02,902 - INFO - Print command sent successfully for files_to_print\c1e38343-fe57-404b-beff-a75e9ee71abb.pdf
+2026-10-14 00:17:04,902 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\e1272347-c05b-4a84-b5a3-81ba2a9421ce.pdf
+2026-10-14 00:17:04,973 - INFO - Print command sent successfully for files_to_print\e1272347-c05b-4a84-b5a3-81ba2a9421ce.pdf
+2026-10-14 00:17:06,980 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\eaabcd69-d77f-48f6-8736-7571fbfe059d.pdf
+2026-10-14 00:17:12,004 - INFO - Print command sent successfully for files_to_print\eaabcd69-d77f-48f6-8736-7571fbfe059d.pdf
+2026-10-14 00:17:14,004 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f90094e8-0863-45eb-ba7b-e0176ae6e097.pdf
+2026-10-14 00:17:14,170 - INFO - Print command sent successfully for files_to_print\f90094e8-0863-45eb-ba7b-e0176ae6e097.pdf
+2026-10-14 00:17:16,170 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\fa597785-81c0-451b-809c-08ddc8a19749.pdf
+2026-10-14 00:17:16,256 - INFO - Print command sent successfully for files_to_print\fa597785-81c0-451b-809c-08ddc8a19749.pdf
+2026-11-11 15:24:43,887 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-11-11 15:24:46,138 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\03e7b7bd-5b8a-4983-9ecc-023cba746ea8.pdf
+2026-11-11 15:24:46,583 - INFO - Print command sent successfully for files_to_print\03e7b7bd-5b8a-4983-9ecc-023cba746ea8.pdf
+2026-11-11 15:24:48,583 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0afc29b6-45b6-4f82-833d-94148425866a.pdf
+2026-11-11 15:24:48,660 - INFO - Print command sent successfully for files_to_print\0afc29b6-45b6-4f82-833d-94148425866a.pdf
+2026-11-11 15:24:50,661 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\0cc46a86-4fc1-48e0-b5a1-a3010926096a.pdf
+2026-11-11 15:24:50,728 - INFO - Print command sent successfully for files_to_print\0cc46a86-4fc1-48e0-b5a1-a3010926096a.pdf
+2026-11-11 15:24:52,729 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\11f839ff-1841-408a-9b74-a5202f923aff.pdf
+2026-11-11 15:24:52,826 - INFO - Print command sent successfully for files_to_print\11f839ff-1841-408a-9b74-a5202f923aff.pdf
+2026-11-11 15:24:54,827 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\26d9f807-4ac9-4142-bf6e-96f12c00de6e.pdf
+2026-11-11 15:24:54,893 - INFO - Print command sent successfully for files_to_print\26d9f807-4ac9-4142-bf6e-96f12c00de6e.pdf
+2026-11-11 15:24:56,894 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\33378861-5b16-439f-a3d6-cdbf9194b5ad.pdf
+2026-11-11 15:24:56,991 - INFO - Print command sent successfully for files_to_print\33378861-5b16-439f-a3d6-cdbf9194b5ad.pdf
+2026-11-11 15:24:58,992 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\37d5a7ed-2437-4eaf-b227-fd5065364c54.pdf
+2026-11-11 15:24:59,069 - INFO - Print command sent successfully for files_to_print\37d5a7ed-2437-4eaf-b227-fd5065364c54.pdf
+2026-11-11 15:25:01,070 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\459d2073-fc25-4eca-a5f6-1db431540426.pdf
+2026-11-11 15:25:01,174 - INFO - Print command sent successfully for files_to_print\459d2073-fc25-4eca-a5f6-1db431540426.pdf
+2026-11-11 15:25:03,175 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4a6baee8-c339-499e-9391-6e7d40b5c893.pdf
+2026-11-11 15:25:03,254 - INFO - Print command sent successfully for files_to_print\4a6baee8-c339-499e-9391-6e7d40b5c893.pdf
+2026-11-11 15:25:05,254 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4b6352fc-b011-4ffc-b934-df0856bbab87.pdf
+2026-11-11 15:25:05,407 - INFO - Print command sent successfully for files_to_print\4b6352fc-b011-4ffc-b934-df0856bbab87.pdf
+2026-11-11 15:25:07,423 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4dca7b06-5b14-44f6-bb67-cd61c9367823.pdf
+2026-11-11 15:25:07,703 - INFO - Print command sent successfully for files_to_print\4dca7b06-5b14-44f6-bb67-cd61c9367823.pdf
+2026-11-11 15:25:09,703 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\54ab94ed-d537-4ecf-903d-5d33fa7e4030.pdf
+2026-11-11 15:25:09,775 - INFO - Print command sent successfully for files_to_print\54ab94ed-d537-4ecf-903d-5d33fa7e4030.pdf
+2026-11-11 15:25:11,776 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\571793a0-bab0-432a-b59b-2852084fbabf.pdf
+2026-11-11 15:25:11,851 - INFO - Print command sent successfully for files_to_print\571793a0-bab0-432a-b59b-2852084fbabf.pdf
+2026-11-11 15:25:13,852 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\68e7cbd6-3497-4069-9682-9f8a5bdf49df.pdf
+2026-11-11 15:25:13,974 - INFO - Print command sent successfully for files_to_print\68e7cbd6-3497-4069-9682-9f8a5bdf49df.pdf
+2026-11-11 15:25:15,975 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\6c66611b-cf95-49e0-ae73-5631e9c96a7c.pdf
+2026-11-11 15:25:16,079 - INFO - Print command sent successfully for files_to_print\6c66611b-cf95-49e0-ae73-5631e9c96a7c.pdf
+2026-11-11 15:25:18,080 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\95752735-267c-4d87-848f-3bf3cad8cbbb.pdf
+2026-11-11 15:25:18,152 - INFO - Print command sent successfully for files_to_print\95752735-267c-4d87-848f-3bf3cad8cbbb.pdf
+2026-11-11 15:25:20,153 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\9b6e9479-6c33-47eb-8d4a-f8e8be3675a9.pdf
+2026-11-11 15:25:20,253 - INFO - Print command sent successfully for files_to_print\9b6e9479-6c33-47eb-8d4a-f8e8be3675a9.pdf
+2026-11-11 15:25:22,253 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b5067672-44b6-43d7-8160-6edd82ba438b.pdf
+2026-11-11 15:25:22,323 - INFO - Print command sent successfully for files_to_print\b5067672-44b6-43d7-8160-6edd82ba438b.pdf
+2026-11-11 15:25:24,324 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\babd772c-c765-4ae4-b522-baffed3a0baa.pdf
+2026-11-11 15:25:24,431 - INFO - Print command sent successfully for files_to_print\babd772c-c765-4ae4-b522-baffed3a0baa.pdf
+2026-11-11 15:25:26,432 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\fa241d44-43a5-4173-856b-e7cf47dd430b.pdf
+2026-11-11 15:25:26,510 - INFO - Print command sent successfully for files_to_print\fa241d44-43a5-4173-856b-e7cf47dd430b.pdf
+2026-11-16 18:09:38,121 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-11-16 18:09:40,937 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\31a93ee4-2894-4c67-8de4-ab72f84c5a68.pdf
+2026-11-16 18:09:42,174 - INFO - Print command sent successfully for files_to_print\31a93ee4-2894-4c67-8de4-ab72f84c5a68.pdf
+2026-11-16 18:09:44,174 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4dcdf129-cbb2-47ae-b05b-8f054d489803.pdf
+2026-11-16 18:09:45,135 - INFO - Print command sent successfully for files_to_print\4dcdf129-cbb2-47ae-b05b-8f054d489803.pdf
+2026-11-16 18:09:47,135 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\5ad6499c-b173-4932-8e1d-3c382f8b84d3.pdf
+2026-11-16 18:09:47,198 - INFO - Print command sent successfully for files_to_print\5ad6499c-b173-4932-8e1d-3c382f8b84d3.pdf
+2026-11-16 18:09:49,199 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\5d447279-3be7-4512-8b92-7f2d4efeeeb3.pdf
+2026-11-16 18:09:53,069 - INFO - Print command sent successfully for files_to_print\5d447279-3be7-4512-8b92-7f2d4efeeeb3.pdf
+2026-11-16 18:09:55,070 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7667e998-e487-432b-ba11-cea7032f43fa.pdf
+2026-11-16 18:09:55,141 - INFO - Print command sent successfully for files_to_print\7667e998-e487-432b-ba11-cea7032f43fa.pdf
+2026-11-16 18:09:57,141 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7f2eb7ef-db69-40d4-93fe-9c95be70c885.pdf
+2026-11-16 18:09:57,206 - INFO - Print command sent successfully for files_to_print\7f2eb7ef-db69-40d4-93fe-9c95be70c885.pdf
+2026-11-16 18:09:59,206 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\892c7d6a-6461-44ea-a2cb-ae243fd5e12b.pdf
+2026-11-16 18:09:59,285 - INFO - Print command sent successfully for files_to_print\892c7d6a-6461-44ea-a2cb-ae243fd5e12b.pdf
+2026-11-16 18:10:01,285 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\91314760-c94f-453c-ba84-801d84e00df5.pdf
+2026-11-16 18:10:01,922 - INFO - Print command sent successfully for files_to_print\91314760-c94f-453c-ba84-801d84e00df5.pdf
+2026-11-16 18:10:03,923 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\9f908532-f525-41e4-a9b4-82617ec2860b.pdf
+2026-11-16 18:10:04,001 - INFO - Print command sent successfully for files_to_print\9f908532-f525-41e4-a9b4-82617ec2860b.pdf
+2026-11-16 18:10:06,002 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b0b08532-0beb-402f-83fd-1b4ba1f83e04.pdf
+2026-11-16 18:10:06,071 - INFO - Print command sent successfully for files_to_print\b0b08532-0beb-402f-83fd-1b4ba1f83e04.pdf
+2026-11-16 18:10:08,072 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b3eeec4f-547e-49d0-bd36-0f67f173e6f5.pdf
+2026-11-16 18:10:08,139 - INFO - Print command sent successfully for files_to_print\b3eeec4f-547e-49d0-bd36-0f67f173e6f5.pdf
+2026-11-16 18:10:10,140 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\b56e8dad-acea-4296-b614-df0823d9611c.pdf
+2026-11-16 18:10:10,206 - INFO - Print command sent successfully for files_to_print\b56e8dad-acea-4296-b614-df0823d9611c.pdf
+2026-11-16 18:10:12,207 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d5235cd6-a62b-4d0b-948a-b5b4cfce46ab.pdf
+2026-11-16 18:10:12,280 - INFO - Print command sent successfully for files_to_print\d5235cd6-a62b-4d0b-948a-b5b4cfce46ab.pdf
+2026-11-16 18:10:14,281 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d81958ce-34aa-49c4-b867-56779ae8792c.pdf
+2026-11-16 18:10:14,348 - INFO - Print command sent successfully for files_to_print\d81958ce-34aa-49c4-b867-56779ae8792c.pdf
+2026-11-16 18:10:16,349 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\e6795779-379d-4db5-9c1b-c0958dbf4b0e.pdf
+2026-11-16 18:10:16,420 - INFO - Print command sent successfully for files_to_print\e6795779-379d-4db5-9c1b-c0958dbf4b0e.pdf
+2026-12-08 14:44:16,366 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-12-08 14:44:19,038 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\02bd0b9b-ada9-4a83-bc6c-866216ce5434.pdf
+2026-12-08 14:44:24,343 - INFO - Print command sent successfully for files_to_print\02bd0b9b-ada9-4a83-bc6c-866216ce5434.pdf
+2026-12-08 14:44:26,344 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\08c30b2f-8368-4434-b7e9-3fb7a292c5c8.pdf
+2026-12-08 14:44:26,598 - INFO - Print command sent successfully for files_to_print\08c30b2f-8368-4434-b7e9-3fb7a292c5c8.pdf
+2026-12-08 14:44:28,598 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\10e9d783-bcdc-46ae-854d-029e5286ee09.pdf
+2026-12-08 14:44:28,872 - INFO - Print command sent successfully for files_to_print\10e9d783-bcdc-46ae-854d-029e5286ee09.pdf
+2026-12-08 14:44:30,872 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1d612f44-c233-4ffb-9127-33d4602c1ca0.pdf
+2026-12-08 14:44:31,010 - INFO - Print command sent successfully for files_to_print\1d612f44-c233-4ffb-9127-33d4602c1ca0.pdf
+2026-12-08 14:44:33,011 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\301d41b7-9013-45c8-9894-2a1a801516fa.pdf
+2026-12-08 14:44:33,300 - INFO - Print command sent successfully for files_to_print\301d41b7-9013-45c8-9894-2a1a801516fa.pdf
+2026-12-08 14:44:35,301 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\32a2793b-29ba-4a31-8f3c-52901a368049.pdf
+2026-12-08 14:44:35,418 - INFO - Print command sent successfully for files_to_print\32a2793b-29ba-4a31-8f3c-52901a368049.pdf
+2026-12-08 14:44:37,419 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\4b5f6282-92a3-4ca7-bd0b-bcb582e3f351.pdf
+2026-12-08 14:44:37,563 - INFO - Print command sent successfully for files_to_print\4b5f6282-92a3-4ca7-bd0b-bcb582e3f351.pdf
+2026-12-08 14:44:39,565 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\5a6a90bc-ecc0-4455-bb86-43c1c37739af.pdf
+2026-12-08 14:44:39,992 - INFO - Print command sent successfully for files_to_print\5a6a90bc-ecc0-4455-bb86-43c1c37739af.pdf
+2026-12-08 14:44:41,994 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\5e07e5de-892d-4705-9ee5-72ca69503d9e.pdf
+2026-12-08 14:44:42,219 - INFO - Print command sent successfully for files_to_print\5e07e5de-892d-4705-9ee5-72ca69503d9e.pdf
+2026-12-08 14:44:44,220 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\740e1553-3496-4e58-85f8-abadca159285.pdf
+2026-12-08 14:44:44,371 - INFO - Print command sent successfully for files_to_print\740e1553-3496-4e58-85f8-abadca159285.pdf
+2026-12-08 14:44:46,371 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\74d67b30-a1c1-4010-b1fc-7faf4ef67138.pdf
+2026-12-08 14:44:46,449 - INFO - Print command sent successfully for files_to_print\74d67b30-a1c1-4010-b1fc-7faf4ef67138.pdf
+2026-12-08 14:44:48,450 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\754579c2-5b96-43d8-9704-71697e18c960.pdf
+2026-12-08 14:44:48,761 - INFO - Print command sent successfully for files_to_print\754579c2-5b96-43d8-9704-71697e18c960.pdf
+2026-12-08 14:44:50,762 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7a31c3fa-6451-4cdf-b882-3133db5f0357.pdf
+2026-12-08 14:44:50,911 - INFO - Print command sent successfully for files_to_print\7a31c3fa-6451-4cdf-b882-3133db5f0357.pdf
+2026-12-08 14:44:52,912 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\7da39039-645f-438f-a04d-3c37129159e2.pdf
+2026-12-08 14:44:53,079 - INFO - Print command sent successfully for files_to_print\7da39039-645f-438f-a04d-3c37129159e2.pdf
+2026-12-08 14:44:55,080 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\80467029-1f13-4083-a588-ab9743a6498f.pdf
+2026-12-08 14:44:55,329 - INFO - Print command sent successfully for files_to_print\80467029-1f13-4083-a588-ab9743a6498f.pdf
+2026-12-08 14:44:57,330 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\86016a08-155b-4ae8-93ba-ffab75031c47.pdf
+2026-12-08 14:44:57,449 - INFO - Print command sent successfully for files_to_print\86016a08-155b-4ae8-93ba-ffab75031c47.pdf
+2026-12-08 14:44:59,480 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\96301ff1-58d9-4287-ab4f-ad6bdac17294.pdf
+2026-12-08 14:44:59,578 - INFO - Print command sent successfully for files_to_print\96301ff1-58d9-4287-ab4f-ad6bdac17294.pdf
+2026-12-08 14:45:01,579 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\9f8b0ea2-3162-418d-976b-0351622d477f.pdf
+2026-12-08 14:45:01,699 - INFO - Print command sent successfully for files_to_print\9f8b0ea2-3162-418d-976b-0351622d477f.pdf
+2026-12-08 14:45:03,700 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\aa7e5ab0-14e2-4eaa-9b04-658d44cb860d.pdf
+2026-12-08 14:45:03,825 - INFO - Print command sent successfully for files_to_print\aa7e5ab0-14e2-4eaa-9b04-658d44cb860d.pdf
+2026-12-14 19:49:12,214 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-12-14 19:49:13,483 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1133637d-722f-4b29-a377-d1ec4f9179c9.pdf
+2026-12-14 19:49:16,738 - INFO - Print command sent successfully for files_to_print\1133637d-722f-4b29-a377-d1ec4f9179c9.pdf
+2026-12-14 19:49:18,738 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1eee74e3-9d1a-4354-865e-e6cdd3e02eb5.pdf
+2026-12-14 19:49:18,843 - INFO - Print command sent successfully for files_to_print\1eee74e3-9d1a-4354-865e-e6cdd3e02eb5.pdf
+2026-12-14 19:49:20,844 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1f32383f-de01-4e04-a336-5d817b2b8c77.pdf
+2026-12-14 19:49:21,032 - INFO - Print command sent successfully for files_to_print\1f32383f-de01-4e04-a336-5d817b2b8c77.pdf
+2026-12-14 19:49:23,032 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\28efd1e4-9691-46bf-bacb-8ddecc4c2dd6.pdf
+2026-12-14 19:49:23,125 - INFO - Print command sent successfully for files_to_print\28efd1e4-9691-46bf-bacb-8ddecc4c2dd6.pdf
+2026-12-14 19:49:25,125 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2a1fde56-b82d-49fe-98dc-5ac7067e4b62.pdf
+2026-12-14 19:49:25,187 - INFO - Print command sent successfully for files_to_print\2a1fde56-b82d-49fe-98dc-5ac7067e4b62.pdf
+2026-12-14 19:49:27,188 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2b18db04-7fef-4b20-b8c3-2d34385e4488.pdf
+2026-12-14 19:49:27,341 - INFO - Print command sent successfully for files_to_print\2b18db04-7fef-4b20-b8c3-2d34385e4488.pdf
+2026-12-14 19:49:29,342 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\47a9cdb8-a06a-48da-be0c-5a45219c6419.pdf
+2026-12-14 19:49:29,410 - INFO - Print command sent successfully for files_to_print\47a9cdb8-a06a-48da-be0c-5a45219c6419.pdf
+2026-12-14 19:49:31,411 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\677d4a52-95dd-4ece-8095-0f8624a67083.pdf
+2026-12-14 19:49:31,533 - INFO - Print command sent successfully for files_to_print\677d4a52-95dd-4ece-8095-0f8624a67083.pdf
+2026-12-14 19:49:33,534 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\741829bb-5153-438d-9524-0ed4ef9c929f.pdf
+2026-12-14 19:49:33,597 - INFO - Print command sent successfully for files_to_print\741829bb-5153-438d-9524-0ed4ef9c929f.pdf
+2026-12-14 19:49:35,597 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\74387365-6ab5-44e8-a9cd-108171452ff5.pdf
+2026-12-14 19:49:35,677 - INFO - Print command sent successfully for files_to_print\74387365-6ab5-44e8-a9cd-108171452ff5.pdf
+2026-12-14 19:49:37,677 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\77efb478-eb89-46be-bf2a-043b19b219de.pdf
+2026-12-14 19:49:37,748 - INFO - Print command sent successfully for files_to_print\77efb478-eb89-46be-bf2a-043b19b219de.pdf
+2026-12-14 19:49:39,749 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\96a2b2db-7fd5-4fdc-8d13-974ab6c396c5.pdf
+2026-12-14 19:49:39,820 - INFO - Print command sent successfully for files_to_print\96a2b2db-7fd5-4fdc-8d13-974ab6c396c5.pdf
+2026-12-14 19:49:41,821 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\a68535a1-3027-46c2-a29d-5fa6afbbf82b.pdf
+2026-12-14 19:49:42,021 - INFO - Print command sent successfully for files_to_print\a68535a1-3027-46c2-a29d-5fa6afbbf82b.pdf
+2026-12-14 19:49:44,021 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\a6aa773e-b3dc-4f90-921b-3b9b5e12ff2c.pdf
+2026-12-14 19:49:44,092 - INFO - Print command sent successfully for files_to_print\a6aa773e-b3dc-4f90-921b-3b9b5e12ff2c.pdf
+2026-12-14 19:49:46,093 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ba754316-a89f-45fb-861b-455f0d1d2d4c.pdf
+2026-12-14 19:49:46,190 - INFO - Print command sent successfully for files_to_print\ba754316-a89f-45fb-861b-455f0d1d2d4c.pdf
+2026-12-14 19:49:48,190 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\beefa6ee-da3e-4076-9046-5abc709814ef.pdf
+2026-12-14 19:49:48,254 - INFO - Print command sent successfully for files_to_print\beefa6ee-da3e-4076-9046-5abc709814ef.pdf
+2026-12-14 19:49:50,255 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\c0c734fd-3946-469a-bb33-1f0288a7b66e.pdf
+2026-12-14 19:49:50,328 - INFO - Print command sent successfully for files_to_print\c0c734fd-3946-469a-bb33-1f0288a7b66e.pdf
+2026-12-14 19:49:52,329 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\c5dfef3b-0fe4-4fea-94ab-50f73d55b063.pdf
+2026-12-14 19:49:52,392 - INFO - Print command sent successfully for files_to_print\c5dfef3b-0fe4-4fea-94ab-50f73d55b063.pdf
+2026-12-14 19:49:54,392 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d81b11e3-994e-4cf6-9b81-9976b44c36c5.pdf
+2026-12-14 19:49:54,459 - INFO - Print command sent successfully for files_to_print\d81b11e3-994e-4cf6-9b81-9976b44c36c5.pdf
+2026-12-14 19:49:56,459 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\df8a065c-2bd0-42d3-a288-ddf36075b7e6.pdf
+2026-12-14 19:49:56,578 - INFO - Print command sent successfully for files_to_print\df8a065c-2bd0-42d3-a288-ddf36075b7e6.pdf
+2026-12-14 19:49:58,578 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\ef827ab3-4f6a-47ca-8c0a-3f76099395c7.pdf
+2026-12-14 19:49:58,651 - INFO - Print command sent successfully for files_to_print\ef827ab3-4f6a-47ca-8c0a-3f76099395c7.pdf
+2026-12-14 19:50:00,652 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f4b88400-5ecc-4f71-a096-ca1e853efdfe.pdf
+2026-12-14 19:50:00,815 - INFO - Print command sent successfully for files_to_print\f4b88400-5ecc-4f71-a096-ca1e853efdfe.pdf
+2026-12-14 19:50:02,816 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\f6315d85-c885-4998-99bf-56d29402e91b.pdf
+2026-12-14 19:50:02,974 - INFO - Print command sent successfully for files_to_print\f6315d85-c885-4998-99bf-56d29402e91b.pdf
+2026-12-23 14:46:27,137 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-12-23 14:47:57,883 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-12-23 14:48:30,969 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-12-23 14:48:46,037 - ERROR - Failed to set paper size on printer 'HP LaserJet 1020': (5, 'SetPrinter', 'Access is denied.')
+2026-12-23 14:48:46,930 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\1acb63e7-ae02-4baf-b443-21a66099aab0.pdf
+2026-12-23 14:48:48,489 - INFO - Print command sent successfully for files_to_print\1acb63e7-ae02-4baf-b443-21a66099aab0.pdf
+2026-12-23 14:48:50,490 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\21f15296-91b6-4791-aac9-ecd4c5392650.pdf
+2026-12-23 14:48:50,646 - INFO - Print command sent successfully for files_to_print\21f15296-91b6-4791-aac9-ecd4c5392650.pdf
+2026-12-23 14:48:52,647 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\2322e0f4-5c8a-40a5-9d09-26e2d8a7fc7f.pdf
+2026-12-23 14:48:52,847 - INFO - Print command sent successfully for files_to_print\2322e0f4-5c8a-40a5-9d09-26e2d8a7fc7f.pdf
+2026-12-23 14:48:54,848 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\27de39f9-09d6-4d62-83df-4e18882bf898.pdf
+2026-12-23 14:48:55,081 - INFO - Print command sent successfully for files_to_print\27de39f9-09d6-4d62-83df-4e18882bf898.pdf
+2026-12-23 14:48:57,082 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\404b5a10-61ac-42cb-b69a-c915c7bb9f17.pdf
+2026-12-23 14:48:57,361 - INFO - Print command sent successfully for files_to_print\404b5a10-61ac-42cb-b69a-c915c7bb9f17.pdf
+2026-12-23 14:48:59,362 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\593d6cdd-1cb7-4dfe-a57a-0bd1093cfc55.pdf
+2026-12-23 14:48:59,494 - INFO - Print command sent successfully for files_to_print\593d6cdd-1cb7-4dfe-a57a-0bd1093cfc55.pdf
+2026-12-23 14:49:01,494 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\5ab2ac72-563b-4685-ab69-b959542b04f5.pdf
+2026-12-23 14:49:01,630 - INFO - Print command sent successfully for files_to_print\5ab2ac72-563b-4685-ab69-b959542b04f5.pdf
+2026-12-23 14:49:03,631 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\6502ec89-378b-4ed0-9e76-ed5d7a0ce75d.pdf
+2026-12-23 14:49:03,791 - INFO - Print command sent successfully for files_to_print\6502ec89-378b-4ed0-9e76-ed5d7a0ce75d.pdf
+2026-12-23 14:49:05,792 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\8a9ffc78-be88-4ab4-836e-c86383dafc21.pdf
+2026-12-23 14:49:05,936 - INFO - Print command sent successfully for files_to_print\8a9ffc78-be88-4ab4-836e-c86383dafc21.pdf
+2026-12-23 14:49:07,937 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\a8e4e22f-bb9e-4318-b69b-a6b2bdff57bc.pdf
+2026-12-23 14:49:08,067 - INFO - Print command sent successfully for files_to_print\a8e4e22f-bb9e-4318-b69b-a6b2bdff57bc.pdf
+2026-12-23 14:49:10,068 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\d7796754-5d76-461c-b224-30e155ad334b.pdf
+2026-12-23 14:49:10,210 - INFO - Print command sent successfully for files_to_print\d7796754-5d76-461c-b224-30e155ad334b.pdf
+2026-12-23 14:49:12,234 - INFO - Sending to printer 'HP LaserJet 1020': files_to_print\eb2d9c5f-24f6-4eb5-84c0-5a021a9a524d.pdf
+2026-12-23 14:49:12,491 - INFO - Print command sent successfully for files_to_print\eb2d9c5f-24f6-4eb5-84c0-5a021a9a524d.pdf

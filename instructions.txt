@@ -1,0 +1,5 @@
+Start venv
+
+& E:/python-print/venv/Scripts/Activate.ps1
+
+python .\index.py
